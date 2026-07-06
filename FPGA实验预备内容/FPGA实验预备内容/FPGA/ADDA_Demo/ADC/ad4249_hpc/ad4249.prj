@@ -1,0 +1,4 @@
+verilog work "blk_14bit.v"
+verilog work "pll_200m_40m.v"
+verilog work "ad_interface.v"
+verilog work "ad4249.v"

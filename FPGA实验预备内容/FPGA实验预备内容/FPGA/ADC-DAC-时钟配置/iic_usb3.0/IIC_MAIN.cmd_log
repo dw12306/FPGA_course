@@ -1,0 +1,479 @@
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_2/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_2/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_2/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_2/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4_copy1/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4_copy1/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_2_copy4_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy2/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_201301287_copy3/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_copy1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130127_copy3_wan1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/dqq_wan/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/dqq_wan/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130130/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130130/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130130/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130130/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130130/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_usb_20130130/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_USB_20130130_CP/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_QQQQQ/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_QQQQQ/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_QQQQQ/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/IIC_QQQQQ/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/IIC_USB/iic_wo1/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 
+xst -intstyle ise -ifn "D:/XJEN_XV6/demo/iic_usb3.0/IIC_MAIN.xst" -ofn "D:/XJEN_XV6/demo/iic_usb3.0/IIC_MAIN.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 IIC_MAIN_cs.ngc IIC_MAIN.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o IIC_MAIN_map.ncd IIC_MAIN.ngd IIC_MAIN.pcf 
+par -w -intstyle ise -ol high -mt off IIC_MAIN_map.ncd IIC_MAIN.ncd IIC_MAIN.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml IIC_MAIN.twx IIC_MAIN.ncd -o IIC_MAIN.twr IIC_MAIN.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f IIC_MAIN.ut IIC_MAIN.ncd 

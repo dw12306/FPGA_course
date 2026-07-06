@@ -1,0 +1,565 @@
+Release 14.2 - xst P.28xd (nt)
+Copyright (c) 1995-2012 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 1.00 secs
+Total CPU time to Xst completion: 0.14 secs
+ 
+--> Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 1.00 secs
+Total CPU time to Xst completion: 0.14 secs
+ 
+--> Reading design: ad4249.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "ad4249.prj"
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "ad4249"
+Output Format                      : NGC
+Target Device                      : xc6vlx130t-1-ff1156
+
+---- Source Options
+Top Module Name                    : ad4249
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Shift Register Extraction          : YES
+ROM Style                          : Auto
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Shift Register Minimum Size        : 2
+Use DSP Block                      : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+LUT Combining                      : Auto
+Reduce Control Sets                : Auto
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 32
+Register Duplication               : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Auto
+Use Synchronous Set                : Auto
+Use Synchronous Reset              : Auto
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Power Reduction                    : NO
+Keep Hierarchy                     : Yes
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+DSP48 Utilization Ratio            : 100
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\blk_14bit.v" into library work
+Parsing module <blk_14bit>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" into library work
+Parsing module <pll_200m_40m>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad_interface.v" into library work
+Parsing module <ad_interface>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad4249.v" into library work
+Parsing module <ad4249>.
+
+=========================================================================
+*                            HDL Elaboration                            *
+=========================================================================
+
+Elaborating module <ad4249>.
+WARNING:HDLCompiler:413 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad4249.v" Line 135: Result of 31-bit expression is truncated to fit in 30-bit target.
+
+Elaborating module <IBUFDS(CAPACITANCE="DONT_CARE",DIFF_TERM="TRUE",IBUF_DELAY_VALUE="0",IFD_DELAY_VALUE="AUTO",IOSTANDARD="DEFAULT")>.
+
+Elaborating module <IBUFGDS(DIFF_TERM="TRUE",IOSTANDARD="DEFAULT",IBUF_DELAY_VALUE="0")>.
+
+Elaborating module <ad_interface>.
+
+Elaborating module <IDDR(DDR_CLK_EDGE="OPPOSITE_EDGE",INIT_Q1=1'b0,INIT_Q2=1'b0,SRTYPE="SYNC")>.
+
+Elaborating module <blk_14bit>.
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad4249.v" Line 435: Assignment to blk_out_a ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad4249.v" Line 449: Assignment to blk_out_b ignored, since the identifier is never used
+
+Elaborating module <pll_200m_40m>.
+
+Elaborating module <IBUFGDS>.
+
+Elaborating module <MMCM_ADV(BANDWIDTH="OPTIMIZED",CLKOUT4_CASCADE="FALSE",CLOCK_HOLD="FALSE",COMPENSATION="ZHOLD",STARTUP_WAIT="FALSE",DIVCLK_DIVIDE=1,CLKFBOUT_MULT_F=5.0,CLKFBOUT_PHASE=0.0,CLKFBOUT_USE_FINE_PS="FALSE",CLKOUT0_DIVIDE_F=25.0,CLKOUT0_PHASE=0.0,CLKOUT0_DUTY_CYCLE=0.5,CLKOUT0_USE_FINE_PS="FALSE",CLKIN1_PERIOD=5.0,REF_JITTER1=0.01)>.
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 130: Assignment to clkfboutb_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 132: Assignment to clkout0b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 133: Assignment to clkout1_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 134: Assignment to clkout1b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 135: Assignment to clkout2_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 136: Assignment to clkout2b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 137: Assignment to clkout3_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 138: Assignment to clkout3b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 139: Assignment to clkout4_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 140: Assignment to clkout5_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 141: Assignment to clkout6_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 153: Assignment to do_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 154: Assignment to drdy_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 160: Assignment to psdone_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 163: Assignment to clkinstopped_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v" Line 164: Assignment to clkfbstopped_unused ignored, since the identifier is never used
+
+Elaborating module <BUFG>.
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <ad4249>.
+    Related source file is "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad4249.v".
+INFO:Xst:3210 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad4249.v" line 424: Output port <doutb> of the instance <a_ad_interface> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad4249.v" line 438: Output port <doutb> of the instance <b_ad_interface> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad4249.v" line 452: Output port <LOCKED> of the instance <u_pll_200m_40m> is unconnected or connected to loadless signal.
+    Found 30-bit register for signal <led_count>.
+    Found 1-bit register for signal <led>.
+    Found 6-bit register for signal <count>.
+    Found 1-bit register for signal <sys_rst>.
+    Found 30-bit adder for signal <led_count[29]_GND_1_o_add_3_OUT> created at line 135.
+    Found 6-bit adder for signal <count[5]_GND_1_o_add_8_OUT> created at line 143.
+    Found 6-bit comparator greater for signal <n0012> created at line 146
+    Found 6-bit comparator greater for signal <count[5]_GND_1_o_LessThan_15_o> created at line 148
+    WARNING:Xst:2404 -  FFs/Latches <pgok<0:0>> (without init value) have a constant value of 1 in block <ad4249>.
+    Summary:
+	inferred   2 Adder/Subtractor(s).
+	inferred  38 D-type flip-flop(s).
+	inferred   2 Comparator(s).
+Unit <ad4249> synthesized.
+
+Synthesizing Unit <ad_interface>.
+    Related source file is "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\ad_interface.v".
+    Found 11-bit register for signal <addra>.
+    Found 11-bit register for signal <addrb>.
+    Found 14-bit register for signal <da_data1>.
+    Found 1-bit register for signal <wr_en>.
+    Found 11-bit adder for signal <addra[10]_GND_4_o_add_3_OUT> created at line 248.
+    Found 11-bit adder for signal <addrb[10]_GND_4_o_add_6_OUT> created at line 256.
+    Summary:
+	inferred   2 Adder/Subtractor(s).
+	inferred  37 D-type flip-flop(s).
+Unit <ad_interface> synthesized.
+
+Synthesizing Unit <pll_200m_40m>.
+    Related source file is "L:\DQQ_FPGA\virtex6vlx130t\ADS4249\ad4249_20121209\pll_200m_40m.v".
+    Summary:
+	no macro.
+Unit <pll_200m_40m> synthesized.
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Adders/Subtractors                                   : 6
+ 11-bit adder                                          : 4
+ 30-bit adder                                          : 1
+ 6-bit adder                                           : 1
+# Registers                                            : 12
+ 1-bit register                                        : 4
+ 11-bit register                                       : 4
+ 14-bit register                                       : 2
+ 30-bit register                                       : 1
+ 6-bit register                                        : 1
+# Comparators                                          : 2
+ 6-bit comparator greater                              : 2
+
+=========================================================================
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Reading core <blk_14bit.ngc>.
+Loading core <blk_14bit> for timing and area information for instance <u_blk_14bit>.
+
+Synthesizing (advanced) Unit <ad4249>.
+The following registers are absorbed into counter <led_count>: 1 register on signal <led_count>.
+The following registers are absorbed into counter <count>: 1 register on signal <count>.
+Unit <ad4249> synthesized (advanced).
+
+Synthesizing (advanced) Unit <ad_interface>.
+The following registers are absorbed into counter <addra>: 1 register on signal <addra>.
+The following registers are absorbed into counter <addrb>: 1 register on signal <addrb>.
+Unit <ad_interface> synthesized (advanced).
+
+=========================================================================
+Advanced HDL Synthesis Report
+
+Macro Statistics
+# Counters                                             : 6
+ 11-bit up counter                                     : 4
+ 30-bit up counter                                     : 1
+ 6-bit up counter                                      : 1
+# Registers                                            : 32
+ Flip-Flops                                            : 32
+# Comparators                                          : 2
+ 6-bit comparator greater                              : 2
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+INFO:Xst:2146 - In block <ad_interface>, Counter <addra> <addrb> are equivalent, XST will keep only <addra>.
+INFO:Xst:1901 - Instance IDDR_inst0 in unit ad_interface of type IDDR has been replaced by IDDR_2CLK
+INFO:Xst:1901 - Instance IDDR_inst2 in unit ad_interface of type IDDR has been replaced by IDDR_2CLK
+INFO:Xst:1901 - Instance IDDR_inst4 in unit ad_interface of type IDDR has been replaced by IDDR_2CLK
+INFO:Xst:1901 - Instance IDDR_inst6 in unit ad_interface of type IDDR has been replaced by IDDR_2CLK
+INFO:Xst:1901 - Instance IDDR_inst8 in unit ad_interface of type IDDR has been replaced by IDDR_2CLK
+INFO:Xst:1901 - Instance IDDR_inst10 in unit ad_interface of type IDDR has been replaced by IDDR_2CLK
+INFO:Xst:1901 - Instance IDDR_inst12 in unit ad_interface of type IDDR has been replaced by IDDR_2CLK
+
+Optimizing unit <pll_200m_40m> ...
+
+Optimizing unit <ad4249> ...
+
+Optimizing unit <ad_interface> ...
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block ad4249, actual ratio is 0.
+
+Final Macro Processing ...
+
+=========================================================================
+Final Register Report
+
+Macro Statistics
+# Registers                                            : 90
+ Flip-Flops                                            : 90
+
+=========================================================================
+
+=========================================================================
+*                           Partition Report                            *
+=========================================================================
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+=========================================================================
+*                            Design Summary                             *
+=========================================================================
+
+Top Level Output File Name         : ad4249.ngc
+
+Primitive and Black Box Usage:
+------------------------------
+# BELS                             : 181
+#      GND                         : 6
+#      INV                         : 7
+#      LUT1                        : 47
+#      LUT2                        : 1
+#      LUT3                        : 1
+#      LUT4                        : 1
+#      LUT5                        : 2
+#      LUT6                        : 9
+#      MUXCY                       : 49
+#      VCC                         : 6
+#      XORCY                       : 52
+# FlipFlops/Latches                : 104
+#      FD                          : 8
+#      FDC                         : 52
+#      FDR                         : 30
+#      IDDR_2CLK                   : 14
+# RAMS                             : 2
+#      RAMB36E1                    : 2
+# Clock Buffers                    : 3
+#      BUFG                        : 3
+# IO Buffers                       : 47
+#      IBUFDS                      : 14
+#      IBUFGDS                     : 2
+#      OBUF                        : 31
+# Others                           : 1
+#      MMCM_ADV                    : 1
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 6vlx130tff1156-1 
+
+
+Slice Logic Utilization: 
+ Number of Slice Registers:             104  out of  160000     0%  
+ Number of Slice LUTs:                   68  out of  80000     0%  
+    Number used as Logic:                68  out of  80000     0%  
+
+Slice Logic Distribution: 
+ Number of LUT Flip Flop pairs used:    114
+   Number with an unused Flip Flop:      10  out of    114     8%  
+   Number with an unused LUT:            46  out of    114    40%  
+   Number of fully used LUT-FF pairs:    58  out of    114    50%  
+   Number of unique control sets:         5
+
+IO Utilization: 
+ Number of IOs:                          63
+ Number of bonded IOBs:                  61  out of    600    10%  
+
+Specific Feature Utilization:
+ Number of Block RAM/FIFO:                2  out of    264     0%  
+    Number using Block RAM only:          2
+ Number of BUFG/BUFGCTRLs:                3  out of     32     9%  
+
+---------------------------
+Partition Resource Summary:
+---------------------------
+
+  No Partitions were found in this design.
+
+---------------------------
+
+
+=========================================================================
+Timing Report
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+sys_clk_p                          | MMCM_ADV:CLKOUT0       | 31    |
+dco_p                              | IBUFGDS+BUFG           | 61    |
+-----------------------------------+------------------------+-------+
+
+Asynchronous Control Signals Information:
+----------------------------------------
+-------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+Control Signal                                                     | Buffer(FF name)                                                                                                                                                    | Load  |
+-------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+a_ad_interface/u_blk_14bit/N1(a_ad_interface/u_blk_14bit/XST_GND:G)| NONE(a_ad_interface/u_blk_14bit/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_noinit.ram/NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram)| 2     |
+b_ad_interface/u_blk_14bit/N1(b_ad_interface/u_blk_14bit/XST_GND:G)| NONE(b_ad_interface/u_blk_14bit/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_noinit.ram/NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram)| 2     |
+-------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -1
+
+   Minimum period: 1.850ns (Maximum Frequency: 540.477MHz)
+   Minimum input arrival time before clock: 0.410ns
+   Maximum output required time after clock: 0.783ns
+   Maximum combinational path delay: 0.402ns
+
+Timing Details:
+---------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'sys_clk_p'
+  Clock period: 0.612ns (frequency: 1633.402MHz)
+  Total number of paths / destination ports: 1396 / 61
+-------------------------------------------------------------------------
+Delay:               3.061ns (Levels of Logic = 2)
+  Source:            led_count_14 (FF)
+  Destination:       led_count_0 (FF)
+  Source Clock:      sys_clk_p rising 0.2X
+  Destination Clock: sys_clk_p rising 0.2X
+
+  Data Path: led_count_14 to led_count_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDR:C->Q              2   0.375   0.784  led_count_14 (led_count_14)
+     LUT6:I0->O            2   0.068   0.781  led_count[29]_GND_1_o_equal_3_o<29>1 (led_count[29]_GND_1_o_equal_3_o<29>)
+     LUT5:I0->O           30   0.068   0.551  led_count[29]_GND_1_o_equal_3_o<29>6 (led_count[29]_GND_1_o_equal_3_o)
+     FDR:R                     0.434          led_count_0
+    ----------------------------------------
+    Total                      3.061ns (0.945ns logic, 2.116ns route)
+                                       (30.9% logic, 69.1% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'dco_p'
+  Clock period: 1.850ns (frequency: 540.477MHz)
+  Total number of paths / destination ports: 296 / 161
+-------------------------------------------------------------------------
+Delay:               1.850ns (Levels of Logic = 2)
+  Source:            sys_rst (FF)
+  Destination:       b_ad_interface/wr_en (FF)
+  Source Clock:      dco_p rising
+  Destination Clock: dco_p rising
+
+  Data Path: sys_rst to b_ad_interface/wr_en
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               2   0.375   0.405  sys_rst (sys_rst)
+     begin scope: 'b_ad_interface:rst_n'
+     INV:I->O             26   0.086   0.550  rst_n_inv1_INV_0 (rst_n_inv)
+     FDC:CLR                   0.434          wr_en
+    ----------------------------------------
+    Total                      1.850ns (0.895ns logic, 0.955ns route)
+                                       (48.4% logic, 51.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'dco_p'
+  Total number of paths / destination ports: 28 / 28
+-------------------------------------------------------------------------
+Offset:              0.410ns (Levels of Logic = 0)
+  Source:            b_ad_interface/IDDR_inst0:Q1 (PAD)
+  Destination:       b_ad_interface/da_data1_0 (FF)
+  Destination Clock: dco_p rising
+
+  Data Path: b_ad_interface/IDDR_inst0:Q1 to b_ad_interface/da_data1_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+    IDDR_2CLK:Q1           1   0.000   0.399  IDDR_inst0 (data0_out1)
+     FDC:D                     0.011          da_data1_0
+    ----------------------------------------
+    Total                      0.410ns (0.011ns logic, 0.399ns route)
+                                       (2.7% logic, 97.3% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'dco_p'
+  Total number of paths / destination ports: 28 / 28
+-------------------------------------------------------------------------
+Offset:              0.783ns (Levels of Logic = 2)
+  Source:            a_ad_interface/da_data1_13 (FF)
+  Destination:       da_data1_a<13> (PAD)
+  Source Clock:      dco_p rising
+
+  Data Path: a_ad_interface/da_data1_13 to da_data1_a<13>
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              2   0.375   0.405  da_data1_13 (da_data1_13)
+     end scope: 'a_ad_interface:da_data1<13>'
+     OBUF:I->O                 0.003          da_data1_a_13_OBUF (da_data1_a<13>)
+    ----------------------------------------
+    Total                      0.783ns (0.378ns logic, 0.405ns route)
+                                       (48.3% logic, 51.7% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'sys_clk_p'
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Offset:              0.783ns (Levels of Logic = 1)
+  Source:            led (FF)
+  Destination:       led (PAD)
+  Source Clock:      sys_clk_p rising 0.2X
+
+  Data Path: led to led
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               2   0.375   0.405  led (led_OBUF)
+     OBUF:I->O                 0.003          led_OBUF (led)
+    ----------------------------------------
+    Total                      0.783ns (0.378ns logic, 0.405ns route)
+                                       (48.3% logic, 51.7% route)
+
+=========================================================================
+Timing constraint: Default path analysis
+  Total number of paths / destination ports: 28 / 14
+-------------------------------------------------------------------------
+Delay:               0.402ns (Levels of Logic = 2)
+  Source:            db0_p (PAD)
+  Destination:       b_ad_interface/IDDR_inst0:D (PAD)
+
+  Data Path: db0_p to b_ad_interface/IDDR_inst0:D
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUFDS:I->O           1   0.003   0.399  db0_IBUFDS_inst (db0)
+     begin scope: 'b_ad_interface:data0'
+    IDDR_2CLK:D                0.000          IDDR_inst0
+    ----------------------------------------
+    Total                      0.402ns (0.003ns logic, 0.399ns route)
+                                       (0.7% logic, 99.3% route)
+
+=========================================================================
+
+Cross Clock Domains Report:
+--------------------------
+
+Clock to Setup on destination clock dco_p
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+dco_p          |    1.850|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock sys_clk_p
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_p      |    3.061|         |         |         |
+---------------+---------+---------+---------+---------+
+
+=========================================================================
+
+
+Total REAL time to Xst completion: 9.00 secs
+Total CPU time to Xst completion: 8.72 secs
+ 
+--> 
+
+Total memory usage is 156680 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   20 (   0 filtered)
+Number of infos    :   11 (   0 filtered)
+

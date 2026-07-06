@@ -1,0 +1,66 @@
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249.ngc ad4249.ngd  
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+xst -intstyle ise -ifn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.xst" -ofn "L:/DQQ_FPGA/virtex6vlx130t/ADS4249/ad4249_20121209/ad4249.syr" 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 
+ngdbuild -intstyle ise -dd _ngo -nt timestamp -uc ucf.ucf -p xc6vlx130t-ff1156-1 ad4249_cs.ngc ad4249.ngd  
+map -intstyle ise -p xc6vlx130t-ff1156-1 -w -logic_opt off -ol high -t 1 -xt 0 -register_duplication off -r 4 -global_opt off -mt off -ir off -pr off -lc off -power off -o ad4249_map.ncd ad4249.ngd ad4249.pcf 
+par -w -intstyle ise -ol high -mt off ad4249_map.ncd ad4249.ncd ad4249.pcf 
+trce -intstyle ise -v 3 -s 1 -n 3 -fastpaths -xml ad4249.twx ad4249.ncd -o ad4249.twr ad4249.pcf -ucf ucf.ucf 
+bitgen -intstyle ise -f ad4249.ut ad4249.ncd 

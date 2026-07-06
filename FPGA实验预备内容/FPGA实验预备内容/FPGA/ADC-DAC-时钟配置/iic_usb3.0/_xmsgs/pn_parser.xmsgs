@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANT: This is an internal file that has been generated   -->
+<!--     by the Xilinx ISE software.  Any direct editing or        -->
+<!--     changes made to this file may result in unpredictable     -->
+<!--     behavior or data corruption.  It is strongly advised that -->
+<!--     users do not edit the contents of this file.              -->
+<!--                                                               -->
+<!-- Copyright (c) 1995-2012 Xilinx, Inc.  All rights reserved.    -->
+
+<messages>
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/IIC_MAIN.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/blk_32_8.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/blk_8.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/blk_8_32.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/blk_8bit.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_bit_ctrl.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1065" >&quot;<arg fmt="%s" index="1">D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_bit_ctrl.v</arg>&quot; Line <arg fmt="%d" index="2">120</arg>. <arg fmt="%s" index="3">Include file found: &apos;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_defines.v&apos; in file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_bit_ctrl.v&quot; line 120
+</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_byte_ctrl.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1065" >&quot;<arg fmt="%s" index="1">D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_byte_ctrl.v</arg>&quot; Line <arg fmt="%d" index="2">67</arg>. <arg fmt="%s" index="3">Include file found: &apos;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_defines.v&apos; in file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_byte_ctrl.v&quot; line 67
+</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_top.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1065" >&quot;<arg fmt="%s" index="1">D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_top.v</arg>&quot; Line <arg fmt="%d" index="2">71</arg>. <arg fmt="%s" index="3">Include file found: &apos;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_defines.v&apos; in file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/i2c_master_top.v&quot; line 71
+</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/pll_200m_100m_40m.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/sys_200m_100m.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/usb_wr_rd.v&quot; into library work</arg>
+</msg>
+
+<msg type="info" file="ProjectMgmt" num="1845" ><arg fmt="%s" index="1">Analyzing Verilog file &quot;D:/XJEN_XV6/chengxu/fpga_demo/iic_usb3.0/wb_inter1.v&quot; into library work</arg>
+</msg>
+
+</messages>
+

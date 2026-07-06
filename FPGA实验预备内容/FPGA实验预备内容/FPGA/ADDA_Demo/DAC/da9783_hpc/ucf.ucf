@@ -1,0 +1,93 @@
+NET  "sys_clk_p"                                IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET  "sys_clk_n"                                IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+
+NET  "sys_clk_p"           LOC = "J9" ;
+NET  "sys_clk_n"           LOC = "H9" ;
+
+NET "sys_clk_p" TNM_NET = TNM_clk_200m;
+TIMESPEC "TS_clk_200m" = PERIOD "TNM_clk_200m" 5 ns ;
+
+
+NET "clk_40m" LOC = L23;
+NET "clk_40m" IOSTANDARD = LVCMOS25 ;
+
+NET "dco_p" LOC = AN27;
+NET "dco_p" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "dco_n" LOC = AM27;
+NET "dco_n" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+
+NET "da_d0_p"  LOC = AJ24;
+NET "da_d0_n"  LOC = AK24;
+NET "da_d1_p"  LOC = AN28;
+NET "da_d1_n"  LOC = AM28;
+NET "da_d2_p"  LOC = AP30;
+NET "da_d2_n"  LOC = AP31;
+NET "da_d3_p"  LOC = AG25;
+NET "da_d3_n"  LOC = AG26;
+NET "da_d4_p"  LOC = AL29;
+NET "da_d4_n"  LOC = AK29;
+NET "da_d5_p"  LOC = AK27;
+NET "da_d5_n"  LOC = AJ27;
+NET "da_d6_p"  LOC = AL28;
+NET "da_d6_n"  LOC = AK28;
+NET "da_d7_p"  LOC = AM25;
+NET "da_d7_n"  LOC = AL25;
+NET "da_d8_p"  LOC = AH25;
+NET "da_d8_n"  LOC = AJ25;
+NET "da_d9_p"  LOC = AL26;
+NET "da_d9_n"  LOC = AM26;
+NET "da_d10_p"  LOC = AP27;
+NET "da_d10_n"  LOC = AP26;
+NET "da_d11_p"  LOC = AN25;
+NET "da_d11_n"  LOC = AN24;
+NET "da_d12_p"  LOC = AK23;
+NET "da_d12_n"  LOC = AL24;
+NET "da_d13_p"  LOC = AN29;
+NET "da_d13_n"  LOC = AP29;
+NET "da_d14_p"  LOC = AP22;
+NET "da_d14_n"  LOC = AN23;
+NET "da_d15_p"  LOC = AM23;
+NET "da_d15_n"  LOC = AL23;
+
+NET "da_dci_p"  LOC = AN30;
+NET "da_dci_n"  LOC = AM30;
+
+NET "da_d0_p"  IOSTANDARD = LVDS_25;
+NET "da_d0_n"  IOSTANDARD = LVDS_25;
+NET "da_d1_p"  IOSTANDARD = LVDS_25;
+NET "da_d1_n"  IOSTANDARD = LVDS_25;
+NET "da_d2_p"  IOSTANDARD = LVDS_25;
+NET "da_d2_n"  IOSTANDARD = LVDS_25;
+NET "da_d3_p"  IOSTANDARD = LVDS_25;
+NET "da_d3_n"  IOSTANDARD = LVDS_25;
+NET "da_d4_p"  IOSTANDARD = LVDS_25;
+NET "da_d4_n"  IOSTANDARD = LVDS_25;
+NET "da_d5_p"  IOSTANDARD = LVDS_25;
+NET "da_d5_n"  IOSTANDARD = LVDS_25;
+NET "da_d6_p"  IOSTANDARD = LVDS_25;
+NET "da_d6_n"  IOSTANDARD = LVDS_25;
+NET "da_d7_p"  IOSTANDARD = LVDS_25;
+NET "da_d7_n"  IOSTANDARD = LVDS_25;
+NET "da_d8_p"  IOSTANDARD = LVDS_25;
+NET "da_d8_n"  IOSTANDARD = LVDS_25;
+NET "da_d9_p"  IOSTANDARD = LVDS_25;
+NET "da_d9_n"  IOSTANDARD = LVDS_25;
+NET "da_d10_p"  IOSTANDARD = LVDS_25;
+NET "da_d10_n"  IOSTANDARD = LVDS_25;
+NET "da_d11_p"  IOSTANDARD = LVDS_25;
+NET "da_d11_n"  IOSTANDARD = LVDS_25;
+NET "da_d12_p"  IOSTANDARD = LVDS_25;
+NET "da_d12_n"  IOSTANDARD = LVDS_25;
+NET "da_d13_p"  IOSTANDARD = LVDS_25;
+NET "da_d13_n"  IOSTANDARD = LVDS_25;
+NET "da_d14_p"  IOSTANDARD = LVDS_25;
+NET "da_d14_n"  IOSTANDARD = LVDS_25;
+NET "da_d15_p"  IOSTANDARD = LVDS_25;
+NET "da_d15_n"  IOSTANDARD = LVDS_25;
+
+NET "da_dci_p"  IOSTANDARD = LVDS_25;
+NET "da_dci_n"  IOSTANDARD = LVDS_25;
+
+NET "led"       LOC =W27;
+NET "led"       IOSTANDARD = LVCMOS25;
+

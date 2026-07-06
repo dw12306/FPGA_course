@@ -1,0 +1,617 @@
+Release 14.2 - xst P.28xd (nt)
+Copyright (c) 1995-2012 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.13 secs
+ 
+--> Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 0.00 secs
+Total CPU time to Xst completion: 0.14 secs
+ 
+--> Reading design: dad9783_top.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "dad9783_top.prj"
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "dad9783_top"
+Output Format                      : NGC
+Target Device                      : xc6vlx130t-1-ff1156
+
+---- Source Options
+Top Module Name                    : dad9783_top
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Shift Register Extraction          : YES
+ROM Style                          : Auto
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Shift Register Minimum Size        : 2
+Use DSP Block                      : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+LUT Combining                      : Auto
+Reduce Control Sets                : Auto
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 32
+Register Duplication               : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Auto
+Use Synchronous Set                : Auto
+Use Synchronous Reset              : Auto
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Power Reduction                    : NO
+Keep Hierarchy                     : Yes
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+DSP48 Utilization Ratio            : 100
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" into library work
+Parsing module <pll_200m_200m>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\blk_sin_9537.v" into library work
+Parsing module <blk_sin_9537>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\blk_cos_9537.v" into library work
+Parsing module <blk_cos_9537>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\sys_clk.v" into library work
+Parsing module <sys_clk>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" into library work
+Parsing module <pll_200m_40m>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\data1.v" into library work
+Parsing module <data1>.
+Analyzing Verilog file "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\dad9783_top.v" into library work
+Parsing module <dad9783_top>.
+
+=========================================================================
+*                            HDL Elaboration                            *
+=========================================================================
+
+Elaborating module <dad9783_top>.
+WARNING:HDLCompiler:413 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\dad9783_top.v" Line 131: Result of 31-bit expression is truncated to fit in 30-bit target.
+
+Elaborating module <data1>.
+
+Elaborating module <ODDR(DDR_CLK_EDGE="SAME_EDGE",INIT=1'b0,SRTYPE="SYNC")>.
+
+Elaborating module <OBUFDS(IOSTANDARD="DEFAULT")>.
+
+Elaborating module <blk_sin_9537>.
+
+Elaborating module <blk_cos_9537>.
+
+Elaborating module <sys_clk>.
+
+Elaborating module <pll_200m_200m>.
+
+Elaborating module <IBUFGDS>.
+
+Elaborating module <MMCM_ADV(BANDWIDTH="OPTIMIZED",CLKOUT4_CASCADE="FALSE",CLOCK_HOLD="FALSE",COMPENSATION="ZHOLD",STARTUP_WAIT="FALSE",DIVCLK_DIVIDE=1,CLKFBOUT_MULT_F=5.0,CLKFBOUT_PHASE=0.0,CLKFBOUT_USE_FINE_PS="FALSE",CLKOUT0_DIVIDE_F=5.0,CLKOUT0_PHASE=0.0,CLKOUT0_DUTY_CYCLE=0.5,CLKOUT0_USE_FINE_PS="FALSE",CLKOUT1_DIVIDE=5,CLKOUT1_PHASE=90.0,CLKOUT1_DUTY_CYCLE=0.5,CLKOUT1_USE_FINE_PS="FALSE",CLKIN1_PERIOD=5.0,REF_JITTER1=0.01)>.
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 135: Assignment to clkfboutb_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 137: Assignment to clkout0b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 139: Assignment to clkout1b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 140: Assignment to clkout2_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 141: Assignment to clkout2b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 142: Assignment to clkout3_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 143: Assignment to clkout3b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 144: Assignment to clkout4_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 145: Assignment to clkout5_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 146: Assignment to clkout6_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 158: Assignment to do_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 159: Assignment to drdy_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 165: Assignment to psdone_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 168: Assignment to clkinstopped_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v" Line 169: Assignment to clkfbstopped_unused ignored, since the identifier is never used
+
+Elaborating module <BUFG>.
+
+Elaborating module <pll_200m_40m>.
+
+Elaborating module <MMCM_ADV(BANDWIDTH="OPTIMIZED",CLKOUT4_CASCADE="FALSE",CLOCK_HOLD="FALSE",COMPENSATION="ZHOLD",STARTUP_WAIT="FALSE",DIVCLK_DIVIDE=1,CLKFBOUT_MULT_F=5.0,CLKFBOUT_PHASE=0.0,CLKFBOUT_USE_FINE_PS="FALSE",CLKOUT0_DIVIDE_F=25.0,CLKOUT0_PHASE=0.0,CLKOUT0_DUTY_CYCLE=0.5,CLKOUT0_USE_FINE_PS="FALSE",CLKIN1_PERIOD=5.0,REF_JITTER1=0.01)>.
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 130: Assignment to clkfboutb_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 132: Assignment to clkout0b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 133: Assignment to clkout1_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 134: Assignment to clkout1b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 135: Assignment to clkout2_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 136: Assignment to clkout2b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 137: Assignment to clkout3_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 138: Assignment to clkout3b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 139: Assignment to clkout4_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 140: Assignment to clkout5_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 141: Assignment to clkout6_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 153: Assignment to do_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 154: Assignment to drdy_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 160: Assignment to psdone_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 163: Assignment to clkinstopped_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v" Line 164: Assignment to clkfbstopped_unused ignored, since the identifier is never used
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <dad9783_top>.
+    Related source file is "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\dad9783_top.v".
+INFO:Xst:3210 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\dad9783_top.v" line 203: Output port <LOCKED> of the instance <u_pll_200m_40m> is unconnected or connected to loadless signal.
+    Found 1-bit register for signal <led>.
+    Found 6-bit register for signal <count>.
+    Found 1-bit register for signal <sys_rst>.
+    Found 30-bit register for signal <led_count>.
+    Found 30-bit adder for signal <led_count[29]_GND_1_o_add_2_OUT> created at line 131.
+    Found 6-bit adder for signal <count[5]_GND_1_o_add_7_OUT> created at line 139.
+    Found 6-bit comparator greater for signal <n0011> created at line 142
+    Found 6-bit comparator greater for signal <count[5]_GND_1_o_LessThan_14_o> created at line 144
+    Summary:
+	inferred   2 Adder/Subtractor(s).
+	inferred  38 D-type flip-flop(s).
+	inferred   2 Comparator(s).
+Unit <dad9783_top> synthesized.
+
+Synthesizing Unit <data1>.
+    Related source file is "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\data1.v".
+        PHASE_MAX = 35'b10010101000000101111100100000000000
+        FREQ_SIN = 30'b111011100110101100101000000000
+    Found 35-bit register for signal <phase_acc_temp_b>.
+    Found 35-bit register for signal <phase_acc_temp_a>.
+    Found 35-bit subtractor for signal <phase_acc_temp_a[34]_PWR_2_o_sub_4_OUT> created at line 141.
+    Found 35-bit subtractor for signal <phase_acc_temp_b[34]_PWR_2_o_sub_7_OUT> created at line 142.
+    Found 35-bit adder for signal <phase_acc_a[34]_GND_2_o_add_9_OUT> created at line 149.
+    Found 35-bit adder for signal <phase_acc_b[34]_GND_2_o_add_12_OUT> created at line 157.
+    Found 35-bit comparator greater for signal <phase_acc_temp_a[34]_PWR_2_o_LessThan_3_o> created at line 141
+    Found 35-bit comparator greater for signal <phase_acc_temp_b[34]_PWR_2_o_LessThan_6_o> created at line 142
+    Summary:
+	inferred   4 Adder/Subtractor(s).
+	inferred  70 D-type flip-flop(s).
+	inferred   2 Comparator(s).
+	inferred   2 Multiplexer(s).
+Unit <data1> synthesized.
+
+Synthesizing Unit <sys_clk>.
+    Related source file is "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\sys_clk.v".
+INFO:Xst:3210 - "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\sys_clk.v" line 32: Output port <LOCKED> of the instance <u_clk> is unconnected or connected to loadless signal.
+    Summary:
+	no macro.
+Unit <sys_clk> synthesized.
+
+Synthesizing Unit <pll_200m_200m>.
+    Related source file is "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_200m.v".
+    Summary:
+	no macro.
+Unit <pll_200m_200m> synthesized.
+
+Synthesizing Unit <pll_200m_40m>.
+    Related source file is "L:\DQQ_FPGA\virtex6vlx130t\DA9783\da9783\pll_200m_40m.v".
+    Summary:
+	no macro.
+Unit <pll_200m_40m> synthesized.
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Adders/Subtractors                                   : 6
+ 30-bit adder                                          : 1
+ 35-bit adder                                          : 2
+ 35-bit subtractor                                     : 2
+ 6-bit adder                                           : 1
+# Registers                                            : 6
+ 1-bit register                                        : 2
+ 30-bit register                                       : 1
+ 35-bit register                                       : 2
+ 6-bit register                                        : 1
+# Comparators                                          : 4
+ 35-bit comparator greater                             : 2
+ 6-bit comparator greater                              : 2
+# Multiplexers                                         : 2
+ 35-bit 2-to-1 multiplexer                             : 2
+
+=========================================================================
+INFO:Xst:1767 - HDL ADVISOR - Resource sharing has identified that some arithmetic operations in this design can share the same physical resources for reduced device utilization. For improved clock frequency you may try to disable resource sharing.
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Reading core <blk_sin_9537.ngc>.
+Reading core <blk_cos_9537.ngc>.
+Loading core <blk_sin_9537> for timing and area information for instance <u_blk_sin_9537>.
+Loading core <blk_cos_9537> for timing and area information for instance <u_blk_cos_9537>.
+
+Synthesizing (advanced) Unit <dad9783_top>.
+The following registers are absorbed into counter <led_count>: 1 register on signal <led_count>.
+The following registers are absorbed into counter <count>: 1 register on signal <count>.
+Unit <dad9783_top> synthesized (advanced).
+
+=========================================================================
+Advanced HDL Synthesis Report
+
+Macro Statistics
+# Adders/Subtractors                                   : 4
+ 35-bit adder                                          : 2
+ 35-bit subtractor                                     : 2
+# Counters                                             : 2
+ 30-bit up counter                                     : 1
+ 6-bit up counter                                      : 1
+# Registers                                            : 72
+ Flip-Flops                                            : 72
+# Comparators                                          : 4
+ 35-bit comparator greater                             : 2
+ 6-bit comparator greater                              : 2
+# Multiplexers                                         : 2
+ 35-bit 2-to-1 multiplexer                             : 2
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+WARNING:Xst:2677 - Node <phase_acc_temp_a_0> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_a_1> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_a_2> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_a_3> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_a_4> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_a_5> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_a_6> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_a_7> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_a_8> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_0> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_1> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_2> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_3> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_4> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_5> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_6> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_7> of sequential type is unconnected in block <data1>.
+WARNING:Xst:2677 - Node <phase_acc_temp_b_8> of sequential type is unconnected in block <data1>.
+
+Optimizing unit <pll_200m_40m> ...
+
+Optimizing unit <sys_clk> ...
+
+Optimizing unit <pll_200m_200m> ...
+
+Optimizing unit <dad9783_top> ...
+
+Optimizing unit <data1> ...
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_9> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_9> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_10> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_10> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_11> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_11> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_12> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_12> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_13> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_13> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_14> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_14> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_15> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_15> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_20> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_20> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_16> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_16> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_21> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_21> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_17> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_17> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_22> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_22> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_18> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_18> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_23> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_23> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_19> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_19> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_24> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_24> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_25> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_25> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_30> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_30> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_26> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_26> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_31> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_31> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_27> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_27> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_32> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_32> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_28> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_28> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_33> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_33> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_29> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_29> 
+INFO:Xst:2261 - The FF/Latch <phase_acc_temp_a_34> in Unit <u_data1> is equivalent to the following FF/Latch, which will be removed : <phase_acc_temp_b_34> 
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block dad9783_top, actual ratio is 0.
+
+Final Macro Processing ...
+
+=========================================================================
+Final Register Report
+
+Macro Statistics
+# Registers                                            : 64
+ Flip-Flops                                            : 64
+
+=========================================================================
+
+=========================================================================
+*                           Partition Report                            *
+=========================================================================
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+=========================================================================
+*                            Design Summary                             *
+=========================================================================
+
+Top Level Output File Name         : dad9783_top.ngc
+
+Primitive and Black Box Usage:
+------------------------------
+# BELS                             : 393
+#      GND                         : 6
+#      INV                         : 45
+#      LUT1                        : 41
+#      LUT2                        : 25
+#      LUT3                        : 5
+#      LUT4                        : 5
+#      LUT5                        : 46
+#      LUT6                        : 10
+#      MUXCY                       : 110
+#      VCC                         : 6
+#      XORCY                       : 94
+# FlipFlops/Latches                : 87
+#      FD                          : 1
+#      FDC                         : 26
+#      FDE                         : 6
+#      FDR                         : 33
+#      FDS                         : 4
+#      ODDR                        : 17
+# RAMS                             : 10
+#      RAMB36E1                    : 10
+# Clock Buffers                    : 5
+#      BUFG                        : 5
+# IO Buffers                       : 21
+#      IBUFGDS                     : 2
+#      OBUF                        : 2
+#      OBUFDS                      : 17
+# Others                           : 2
+#      MMCM_ADV                    : 2
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 6vlx130tff1156-1 
+
+
+Slice Logic Utilization: 
+ Number of Slice Registers:              87  out of  160000     0%  
+ Number of Slice LUTs:                  177  out of  80000     0%  
+    Number used as Logic:               177  out of  80000     0%  
+
+Slice Logic Distribution: 
+ Number of LUT Flip Flop pairs used:    202
+   Number with an unused Flip Flop:     115  out of    202    56%  
+   Number with an unused LUT:            25  out of    202    12%  
+   Number of fully used LUT-FF pairs:    62  out of    202    30%  
+   Number of unique control sets:         8
+
+IO Utilization: 
+ Number of IOs:                          91
+ Number of bonded IOBs:                  36  out of    600     6%  
+
+Specific Feature Utilization:
+ Number of Block RAM/FIFO:               10  out of    264     3%  
+    Number using Block RAM only:         10
+ Number of BUFG/BUFGCTRLs:                5  out of     32    15%  
+
+---------------------------
+Partition Resource Summary:
+---------------------------
+
+  No Partitions were found in this design.
+
+---------------------------
+
+
+=========================================================================
+Timing Report
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------+------------------------+-------+
+Clock Signal                       | Clock buffer(FF name)  | Load  |
+-----------------------------------+------------------------+-------+
+dco_p                              | MMCM_ADV:CLKOUT0       | 24    |
+sys_clk_p                          | MMCM_ADV:CLKOUT0       | 31    |
+dco_p                              | MMCM_ADV:CLKOUT1       | 42    |
+-----------------------------------+------------------------+-------+
+
+Asynchronous Control Signals Information:
+----------------------------------------
+-----------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+Control Signal                                             | Buffer(FF name)                                                                                                                                             | Load  |
+-----------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+u_data1/u_blk_cos_9537/N1(u_data1/u_blk_cos_9537/XST_GND:G)| NONE(u_data1/u_blk_cos_9537/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[1].ram.r/v6_init.ram/NO_BMM_INFO.SP.SIMPLE_PRIM36.ram)| 10    |
+u_data1/u_blk_sin_9537/N1(u_data1/u_blk_sin_9537/XST_GND:G)| NONE(u_data1/u_blk_sin_9537/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[4].ram.r/v6_init.ram/NO_BMM_INFO.SP.SIMPLE_PRIM36.ram)| 10    |
+-----------------------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -1
+
+   Minimum period: 7.136ns (Maximum Frequency: 140.135MHz)
+   Minimum input arrival time before clock: No path found
+   Maximum output required time after clock: 1.009ns
+   Maximum combinational path delay: No path found
+
+Timing Details:
+---------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'dco_p'
+  Clock period: 7.136ns (frequency: 140.135MHz)
+  Total number of paths / destination ports: 122935 / 240
+-------------------------------------------------------------------------
+Delay:               1.784ns (Levels of Logic = 2)
+  Source:            sys_rst (FF)
+  Destination:       u_data1/phase_acc_temp_a_9 (FF)
+  Source Clock:      dco_p rising
+  Destination Clock: dco_p rising +90
+
+  Data Path: sys_rst to u_data1/phase_acc_temp_a_9
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDS:C->Q              2   0.375   0.405  sys_rst (sys_rst)
+     begin scope: 'u_data1:rst_n'
+     INV:I->O             14   0.086   0.484  rst_n_inv1_INV_0 (rst_n_inv)
+     FDC:CLR                   0.434          phase_acc_temp_a_9
+    ----------------------------------------
+    Total                      1.784ns (0.895ns logic, 0.889ns route)
+                                       (50.2% logic, 49.8% route)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'sys_clk_p'
+  Clock period: 0.612ns (frequency: 1633.402MHz)
+  Total number of paths / destination ports: 1396 / 61
+-------------------------------------------------------------------------
+Delay:               3.061ns (Levels of Logic = 2)
+  Source:            led_count_14 (FF)
+  Destination:       led_count_0 (FF)
+  Source Clock:      sys_clk_p rising 0.2X
+  Destination Clock: sys_clk_p rising 0.2X
+
+  Data Path: led_count_14 to led_count_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDR:C->Q              2   0.375   0.784  led_count_14 (led_count_14)
+     LUT6:I0->O            2   0.068   0.781  led_count[29]_GND_1_o_equal_2_o<29>1 (led_count[29]_GND_1_o_equal_2_o<29>)
+     LUT5:I0->O           30   0.068   0.551  led_count[29]_GND_1_o_equal_2_o<29>6 (led_count[29]_GND_1_o_equal_2_o)
+     FDR:R                     0.434          led_count_0
+    ----------------------------------------
+    Total                      3.061ns (0.945ns logic, 2.116ns route)
+                                       (30.9% logic, 69.1% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'dco_p'
+  Total number of paths / destination ports: 34 / 34
+-------------------------------------------------------------------------
+Offset:              1.009ns (Levels of Logic = 2)
+  Source:            u_data1/ODDR_inst0 (FF)
+  Destination:       da_d0_p (PAD)
+  Source Clock:      dco_p rising
+
+  Data Path: u_data1/ODDR_inst0 to da_d0_p
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     ODDR:C->Q             1   0.607   0.399  ODDR_inst0 (da_d0)
+     OBUFDS:I->O               0.003          OBUFDS_inst0 (da_d0_p)
+     end scope: 'u_data1:da_d0_p'
+    ----------------------------------------
+    Total                      1.009ns (0.610ns logic, 0.399ns route)
+                                       (60.5% logic, 39.5% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'sys_clk_p'
+  Total number of paths / destination ports: 1 / 1
+-------------------------------------------------------------------------
+Offset:              0.783ns (Levels of Logic = 1)
+  Source:            led (FF)
+  Destination:       led (PAD)
+  Source Clock:      sys_clk_p rising 0.2X
+
+  Data Path: led to led
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FD:C->Q               2   0.375   0.405  led (led_OBUF)
+     OBUF:I->O                 0.003          led_OBUF (led)
+    ----------------------------------------
+    Total                      0.783ns (0.378ns logic, 0.405ns route)
+                                       (48.3% logic, 51.7% route)
+
+=========================================================================
+
+Cross Clock Domains Report:
+--------------------------
+
+Clock to Setup on destination clock dco_p
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+dco_p          |    4.785|         |         |         |
+---------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock sys_clk_p
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_p      |    3.061|         |         |         |
+---------------+---------+---------+---------+---------+
+
+=========================================================================
+
+
+Total REAL time to Xst completion: 11.00 secs
+Total CPU time to Xst completion: 11.23 secs
+ 
+--> 
+
+Total memory usage is 158280 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :   50 (   0 filtered)
+Number of infos    :   29 (   0 filtered)
+

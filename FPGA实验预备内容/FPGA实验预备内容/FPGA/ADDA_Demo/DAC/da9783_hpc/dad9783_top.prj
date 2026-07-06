@@ -1,0 +1,7 @@
+verilog work "pll_200m_200m.v"
+verilog work "blk_sin_9537.v"
+verilog work "blk_cos_9537.v"
+verilog work "sys_clk.v"
+verilog work "pll_200m_40m.v"
+verilog work "data1.v"
+verilog work "dad9783_top.v"

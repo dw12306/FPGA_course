@@ -1,0 +1,17 @@
+PROMGEN: Xilinx Prom Generator P.28xd
+Copyright (c) 1995-2012 Xilinx, Inc.  All rights reserved.
+
+promgen -w -p mcs -c FF -o L:\DQQ_FPGA\virtex6vlx130t\ceshi\da9783_hpc//da -x xcf128x -u 00000000 L:/DQQ_FPGA/virtex6vlx130t/ceshi/da9783_hpc/dad9783_top.bit -bpi_dc parallel -data_width 16 
+
+PROM L:\DQQ_FPGA\virtex6vlx130t\ceshi\da9783_hpc\da.prm map: Fri Feb 01 16:45:07 2013
+
+Calculating PROM checksum with fill value ff
+
+Format        Mcs86 (32-bit)
+Size          16384K
+PROM start    0000:0000
+PROM end      00ff:ffff
+PROM checksum ac5e8625
+
+        Addr1        Addr2                     Date File(s)
+    0000:0000    0053:638b     Jan 21 19:49:30 2013 L:/DQQ_FPGA/virtex6vlx130t/ceshi/da9783_hpc/dad9783_top.bit

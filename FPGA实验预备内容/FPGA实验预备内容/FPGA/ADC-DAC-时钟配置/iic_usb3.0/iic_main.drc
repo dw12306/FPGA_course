@@ -1,0 +1,34 @@
+Release 14.2 Drc P.28xd (nt)
+Copyright (c) 1995-2012 Xilinx, Inc.  All rights reserved.
+
+Mon Mar 11 15:48:07 2013
+
+drc -z IIC_MAIN.ncd IIC_MAIN.pcf
+
+WARNING:PhysDesignRules:372 - Gated clock. Clock net icon_control0<13> is
+   sourced by a combinatorial pin. This is not good design practice. Use the CE
+   pin to control the loading of data into the flip-flop.
+WARNING:PhysDesignRules:372 - Gated clock. Clock net
+   u_wb_inter/main_state[5]_PWR_9_o_Mux_132_o is sourced by a combinatorial pin.
+   This is not good design practice. Use the CE pin to control the loading of
+   data into the flip-flop.
+INFO:PhysDesignRules:2288 - The read port and write port clocks of BRAM
+   instance,
+   u_usb_wr_rd/u_blk_8bit/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen
+   /valid.cstr/ramloop[0].ram.r/v6_noinit.ram/NO_BMM_INFO.SDP.WIDE_PRIM18.ram,
+   are using the same clock signal (synchronous clocking) with WRITE_FIRST mode
+   specified. This configuration may encounter address collisions if the same
+   address appears on both ports. It is suggested for this configuration to use
+   READ_FIRST mode to avoid any conditions for address collision. See the FPGA
+   Memory Resources User Guide for additional information.
+INFO:PhysDesignRules:2288 - The read port and write port clocks of BRAM
+   instance,
+   u_wb_inter/u_blk_8/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/val
+   id.cstr/ramloop[0].ram.r/v6_noinit.ram/NO_BMM_INFO.SDP.WIDE_PRIM18.ram, are
+   using the same clock signal (synchronous clocking) with WRITE_FIRST mode
+   specified. This configuration may encounter address collisions if the same
+   address appears on both ports. It is suggested for this configuration to use
+   READ_FIRST mode to avoid any conditions for address collision. See the FPGA
+   Memory Resources User Guide for additional information.
+DRC detected 0 errors and 2 warnings.  Please see the previously displayed
+individual error or warning messages for more details.

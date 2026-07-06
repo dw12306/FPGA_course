@@ -1,0 +1,1323 @@
+Release 14.2 - xst P.28xd (nt)
+Copyright (c) 1995-2012 Xilinx, Inc.  All rights reserved.
+--> Parameter TMPDIR set to xst/projnav.tmp
+
+
+Total REAL time to Xst completion: 3.00 secs
+Total CPU time to Xst completion: 2.78 secs
+ 
+--> Parameter xsthdpdir set to xst
+
+
+Total REAL time to Xst completion: 3.00 secs
+Total CPU time to Xst completion: 2.78 secs
+ 
+--> Reading design: IIC_MAIN.prj
+
+TABLE OF CONTENTS
+  1) Synthesis Options Summary
+  2) HDL Parsing
+  3) HDL Elaboration
+  4) HDL Synthesis
+       4.1) HDL Synthesis Report
+  5) Advanced HDL Synthesis
+       5.1) Advanced HDL Synthesis Report
+  6) Low Level Synthesis
+  7) Partition Report
+  8) Design Summary
+       8.1) Primitive and Black Box Usage
+       8.2) Device utilization summary
+       8.3) Partition Resource Summary
+       8.4) Timing Report
+            8.4.1) Clock Information
+            8.4.2) Asynchronous Control Signals Information
+            8.4.3) Timing Summary
+            8.4.4) Timing Details
+            8.4.5) Cross Clock Domains Report
+
+
+=========================================================================
+*                      Synthesis Options Summary                        *
+=========================================================================
+---- Source Parameters
+Input File Name                    : "IIC_MAIN.prj"
+Ignore Synthesis Constraint File   : NO
+
+---- Target Parameters
+Output File Name                   : "IIC_MAIN"
+Output Format                      : NGC
+Target Device                      : xc6vlx130t-1-ff1156
+
+---- Source Options
+Top Module Name                    : IIC_MAIN
+Automatic FSM Extraction           : YES
+FSM Encoding Algorithm             : Auto
+Safe Implementation                : No
+FSM Style                          : LUT
+RAM Extraction                     : Yes
+RAM Style                          : Auto
+ROM Extraction                     : Yes
+Shift Register Extraction          : YES
+ROM Style                          : Auto
+Resource Sharing                   : YES
+Asynchronous To Synchronous        : NO
+Shift Register Minimum Size        : 2
+Use DSP Block                      : Auto
+Automatic Register Balancing       : No
+
+---- Target Options
+LUT Combining                      : Auto
+Reduce Control Sets                : Auto
+Add IO Buffers                     : YES
+Global Maximum Fanout              : 100000
+Add Generic Clock Buffer(BUFG)     : 32
+Register Duplication               : YES
+Optimize Instantiated Primitives   : NO
+Use Clock Enable                   : Auto
+Use Synchronous Set                : Auto
+Use Synchronous Reset              : Auto
+Pack IO Registers into IOBs        : Auto
+Equivalent register Removal        : YES
+
+---- General Options
+Optimization Goal                  : Speed
+Optimization Effort                : 1
+Power Reduction                    : NO
+Keep Hierarchy                     : Yes
+Netlist Hierarchy                  : As_Optimized
+RTL Output                         : Yes
+Global Optimization                : AllClockNets
+Read Cores                         : YES
+Write Timing Constraints           : NO
+Cross Clock Analysis               : NO
+Hierarchy Separator                : /
+Bus Delimiter                      : <>
+Case Specifier                     : Maintain
+Slice Utilization Ratio            : 100
+BRAM Utilization Ratio             : 100
+DSP48 Utilization Ratio            : 100
+Auto BRAM Packing                  : NO
+Slice Utilization Ratio Delta      : 5
+
+=========================================================================
+
+
+=========================================================================
+*                          HDL Parsing                                  *
+=========================================================================
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\i2c_master_bit_ctrl.v" into library work
+Parsing verilog file "i2c_master_defines.v" included at line 120.
+Parsing module <i2c_master_bit_ctrl>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" into library work
+Parsing module <pll_200m_100m_40m>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\i2c_master_byte_ctrl.v" into library work
+Parsing verilog file "i2c_master_defines.v" included at line 67.
+Parsing module <i2c_master_byte_ctrl>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\blk_8_32.v" into library work
+Parsing module <blk_8_32>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\blk_8bit.v" into library work
+Parsing module <blk_8bit>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\blk_8.v" into library work
+Parsing module <blk_8>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\blk_32_8.v" into library work
+Parsing module <blk_32_8>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\wb_inter1.v" into library work
+Parsing module <wb_inter1>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\usb_wr_rd.v" into library work
+Parsing module <usb_wr_rd>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v" into library work
+Parsing module <sys_100m_40m>.
+WARNING:HDLCompiler:751 - "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v" Line 29: Redeclaration of ansi port sys_clk_p is not allowed
+WARNING:HDLCompiler:751 - "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v" Line 30: Redeclaration of ansi port sys_clk_n is not allowed
+WARNING:HDLCompiler:751 - "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v" Line 31: Redeclaration of ansi port clk_100m is not allowed
+WARNING:HDLCompiler:751 - "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v" Line 32: Redeclaration of ansi port clk_100m_fan is not allowed
+WARNING:HDLCompiler:751 - "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v" Line 33: Redeclaration of ansi port clk_40m is not allowed
+WARNING:HDLCompiler:751 - "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v" Line 34: Redeclaration of ansi port rst_n is not allowed
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\i2c_master_top.v" into library work
+Parsing verilog file "i2c_master_defines.v" included at line 71.
+Parsing module <i2c_master_top>.
+Analyzing Verilog file "D:\XJEN_XV6\demo\iic_usb3.0\IIC_MAIN.v" into library work
+Parsing module <IIC_MAIN>.
+
+=========================================================================
+*                            HDL Elaboration                            *
+=========================================================================
+
+Elaborating module <IIC_MAIN>.
+
+Elaborating module <i2c_master_top>.
+
+Elaborating module <i2c_master_byte_ctrl>.
+
+Elaborating module <i2c_master_bit_ctrl>.
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\IIC_MAIN.v" Line 139: Assignment to ack ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\IIC_MAIN.v" Line 140: Assignment to inta ignored, since the identifier is never used
+
+Elaborating module <wb_inter1>.
+
+Elaborating module <blk_8>.
+
+Elaborating module <usb_wr_rd>.
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\usb_wr_rd.v" Line 223: Assignment to fifo_rd ignored, since the identifier is never used
+
+Elaborating module <blk_32_8>.
+
+Elaborating module <blk_8bit>.
+
+Elaborating module <blk_8_32>.
+
+Elaborating module <sys_100m_40m>.
+
+Elaborating module <pll_200m_100m_40m>.
+
+Elaborating module <IBUFGDS>.
+
+Elaborating module <MMCM_ADV(BANDWIDTH="OPTIMIZED",CLKOUT4_CASCADE="FALSE",CLOCK_HOLD="FALSE",COMPENSATION="ZHOLD",STARTUP_WAIT="FALSE",DIVCLK_DIVIDE=1,CLKFBOUT_MULT_F=5.0,CLKFBOUT_PHASE=0.0,CLKFBOUT_USE_FINE_PS="FALSE",CLKOUT0_DIVIDE_F=10.0,CLKOUT0_PHASE=0.0,CLKOUT0_DUTY_CYCLE=0.5,CLKOUT0_USE_FINE_PS="FALSE",CLKOUT1_DIVIDE=10,CLKOUT1_PHASE=180.0,CLKOUT1_DUTY_CYCLE=0.5,CLKOUT1_USE_FINE_PS="FALSE",CLKOUT2_DIVIDE=25,CLKOUT2_PHASE=0.0,CLKOUT2_DUTY_CYCLE=0.5,CLKOUT2_USE_FINE_PS="FALSE",CLKIN1_PERIOD=5.0,REF_JITTER1=0.01)>.
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 140: Assignment to clkfboutb_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 142: Assignment to clkout0b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 144: Assignment to clkout1b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 146: Assignment to clkout2b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 147: Assignment to clkout3_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 148: Assignment to clkout3b_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 149: Assignment to clkout4_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 150: Assignment to clkout5_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 151: Assignment to clkout6_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 163: Assignment to do_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 164: Assignment to drdy_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 170: Assignment to psdone_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 173: Assignment to clkinstopped_unused ignored, since the identifier is never used
+WARNING:HDLCompiler:1127 - "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v" Line 174: Assignment to clkfbstopped_unused ignored, since the identifier is never used
+
+Elaborating module <BUFG>.
+
+=========================================================================
+*                           HDL Synthesis                               *
+=========================================================================
+
+Synthesizing Unit <IIC_MAIN>.
+    Related source file is "D:\XJEN_XV6\demo\iic_usb3.0\IIC_MAIN.v".
+    Set property "syn_keep = 1" for signal <adr>.
+    Set property "syn_keep = 1" for signal <dat_i>.
+    Set property "syn_keep = 1" for signal <dat_o>.
+    Set property "syn_keep = 1" for signal <usb_dq>.
+    Set property "syn_keep = 1" for signal <scl>.
+    Set property "syn_keep = 1" for signal <scl_o>.
+    Set property "syn_keep = 1" for signal <scl_oen>.
+    Set property "syn_keep = 1" for signal <sda>.
+    Set property "syn_keep = 1" for signal <sda_o>.
+    Set property "syn_keep = 1" for signal <sda_oen>.
+    Set property "syn_keep = 1" for signal <sda_i>.
+    Set property "syn_keep = 1" for signal <scl_i>.
+    Set property "syn_keep = 1" for signal <scl_i_reg>.
+    Set property "syn_keep = 1" for signal <sda_i_reg>.
+    Set property "syn_keep = 1" for signal <usb_reset>.
+    Set property "syn_keep = 1" for signal <flaga>.
+    Set property "syn_keep = 1" for signal <flagb>.
+WARNING:Xst:647 - Input <usb_reset> is never used. This port will be preserved and left unconnected if it belongs to a top-level block or it belongs to a sub-block and the hierarchy of this sub-block is preserved.
+INFO:Xst:3210 - "D:\XJEN_XV6\demo\iic_usb3.0\IIC_MAIN.v" line 128: Output port <wb_ack_o> of the instance <i2c_top> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "D:\XJEN_XV6\demo\iic_usb3.0\IIC_MAIN.v" line 128: Output port <wb_inta_o> of the instance <i2c_top> is unconnected or connected to loadless signal.
+INFO:Xst:3210 - "D:\XJEN_XV6\demo\iic_usb3.0\IIC_MAIN.v" line 152: Output port <sel> of the instance <u_wb_inter> is unconnected or connected to loadless signal.
+    Found 1-bit register for signal <sda_i_reg>.
+    Found 5-bit register for signal <count>.
+    Found 1-bit register for signal <rstn>.
+    Found 1-bit register for signal <scl_i_reg>.
+    Found 5-bit adder for signal <count[4]_GND_1_o_add_3_OUT> created at line 116.
+    Found 1-bit tristate buffer for signal <scl> created at line 101
+    Found 1-bit tristate buffer for signal <sda> created at line 103
+    Found 5-bit comparator greater for signal <n0016> created at line 119
+    Found 5-bit comparator greater for signal <count[4]_PWR_1_o_LessThan_10_o> created at line 121
+INFO:Xst:2774 - HDL ADVISOR - KEEP property attached to signal sda_i may hinder XST clustering optimizations.
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+	inferred   8 D-type flip-flop(s).
+	inferred   2 Comparator(s).
+	inferred   2 Tristate(s).
+Unit <IIC_MAIN> synthesized.
+
+Synthesizing Unit <i2c_master_top>.
+    Related source file is "D:\XJEN_XV6\demo\iic_usb3.0\i2c_master_top.v".
+        ARST_LVL = 1'b0
+    Set property "syn_keep = 1" for signal <sr<7>>.
+    Set property "syn_keep = 1" for signal <sr<6>>.
+    Set property "syn_keep = 1" for signal <sr<5>>.
+    Set property "syn_keep = 1" for signal <sr<4:2>>.
+    Set property "syn_keep = 1" for signal <sr<1>>.
+    Set property "syn_keep = 1" for signal <sr<0>>.
+    Set property "syn_keep = 1" for signal <irxack>.
+    Set property "syn_keep = 1" for signal <rxack>.
+    Set property "syn_keep = 1" for signal <tip>.
+    Set property "syn_keep = 1" for signal <irq_flag>.
+    Set property "syn_keep = 1" for signal <i2c_busy>.
+    Set property "syn_keep = 1" for signal <i2c_al>.
+    Set property "syn_keep = 1" for signal <al>.
+    Found 16-bit register for signal <prer>.
+    Found 8-bit register for signal <ctr>.
+    Found 8-bit register for signal <txr>.
+    Found 1-bit register for signal <cr<7>>.
+    Found 1-bit register for signal <cr<6>>.
+    Found 1-bit register for signal <cr<5>>.
+    Found 1-bit register for signal <cr<4>>.
+    Found 1-bit register for signal <cr<3>>.
+    Found 1-bit register for signal <cr<2>>.
+    Found 1-bit register for signal <cr<1>>.
+    Found 1-bit register for signal <cr<0>>.
+    Found 1-bit register for signal <al>.
+    Found 1-bit register for signal <rxack>.
+    Found 1-bit register for signal <tip>.
+    Found 1-bit register for signal <irq_flag>.
+    Found 1-bit register for signal <wb_inta_o>.
+    Found 8-bit register for signal <wb_dat_o>.
+    Found 1-bit register for signal <wb_ack_o>.
+    Found 8-bit 8-to-1 multiplexer for signal <wb_adr_i[2]_GND_4_o_wide_mux_4_OUT> created at line 156.
+INFO:Xst:2774 - HDL ADVISOR - KEEP property attached to signal irxack may hinder XST clustering optimizations.
+INFO:Xst:2774 - HDL ADVISOR - KEEP property attached to signal sr<7> may hinder XST clustering optimizations.
+    Summary:
+	inferred  54 D-type flip-flop(s).
+	inferred   8 Multiplexer(s).
+Unit <i2c_master_top> synthesized.
+
+Synthesizing Unit <i2c_master_byte_ctrl>.
+    Related source file is "D:\XJEN_XV6\demo\iic_usb3.0\i2c_master_byte_ctrl.v".
+        ST_IDLE = 5'b00000
+        ST_START = 5'b00001
+        ST_READ = 5'b00010
+        ST_WRITE = 5'b00100
+        ST_ACK = 5'b01000
+        ST_STOP = 5'b10000
+    Set property "syn_keep = 1" for signal <core_cmd>.
+    Set property "syn_keep = 1" for signal <sr>.
+    Set property "syn_keep = 1" for signal <dcnt>.
+    Set property "syn_keep = 1" for signal <core_txd>.
+    Set property "syn_keep = 1" for signal <core_rxd>.
+    Set property "syn_keep = 1" for signal <shift>.
+    Set property "syn_keep = 1" for signal <ld>.
+    Set property "syn_keep = 1" for signal <go>.
+    Set property "syn_keep = 1" for signal <cnt_done>.
+    Found 3-bit register for signal <dcnt>.
+    Found 4-bit register for signal <core_cmd>.
+    Found 5-bit register for signal <c_state>.
+    Found 8-bit register for signal <sr>.
+    Found 1-bit register for signal <core_txd>.
+    Found 1-bit register for signal <shift>.
+    Found 1-bit register for signal <ld>.
+    Found 1-bit register for signal <cmd_ack>.
+    Found 1-bit register for signal <ack_out>.
+    Found finite state machine <FSM_0> for signal <c_state>.
+    -----------------------------------------------------------------------
+    | States             | 6                                              |
+    | Transitions        | 26                                             |
+    | Inputs             | 10                                             |
+    | Outputs            | 11                                             |
+    | Clock              | clk (rising_edge)                              |
+    | Reset              | nReset (negative)                              |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | 00000                                          |
+    | Encoding           | auto                                           |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found 3-bit subtractor for signal <dcnt[2]_GND_5_o_sub_9_OUT> created at line 187.
+    Found 1-bit 4-to-1 multiplexer for signal <_n0166> created at line 225.
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+	inferred  20 D-type flip-flop(s).
+	inferred  25 Multiplexer(s).
+	inferred   1 Finite State Machine(s).
+Unit <i2c_master_byte_ctrl> synthesized.
+
+Synthesizing Unit <i2c_master_bit_ctrl>.
+    Related source file is "D:\XJEN_XV6\demo\iic_usb3.0\i2c_master_bit_ctrl.v".
+        idle = 17'b00000000000000000
+        start_a = 17'b00000000000000001
+        start_b = 17'b00000000000000010
+        start_c = 17'b00000000000000100
+        start_d = 17'b00000000000001000
+        start_e = 17'b00000000000010000
+        stop_a = 17'b00000000000100000
+        stop_b = 17'b00000000001000000
+        stop_c = 17'b00000000010000000
+        stop_d = 17'b00000000100000000
+        rd_a = 17'b00000001000000000
+        rd_b = 17'b00000010000000000
+        rd_c = 17'b00000100000000000
+        rd_d = 17'b00001000000000000
+        wr_a = 17'b00010000000000000
+        wr_b = 17'b00100000000000000
+        wr_c = 17'b01000000000000000
+        wr_d = 17'b10000000000000000
+    Set property "syn_keep = 1" for signal <cnt>.
+    Set property "syn_keep = 1" for signal <sSCL>.
+    Set property "syn_keep = 1" for signal <sSDA>.
+    Set property "syn_keep = 1" for signal <dscl_oen>.
+    Set property "syn_keep = 1" for signal <sda_chk>.
+    Set property "syn_keep = 1" for signal <clk_en>.
+    Set property "syn_keep = 1" for signal <slave_wait>.
+    Set property "syn_keep = 1" for signal <dSCL>.
+    Set property "syn_keep = 1" for signal <dSDA>.
+    Set property "syn_keep = 1" for signal <sta_condition>.
+    Set property "syn_keep = 1" for signal <sto_condition>.
+    Found 16-bit register for signal <cnt>.
+    Found 17-bit register for signal <c_state>.
+    Found 1-bit register for signal <sta_condition>.
+    Found 1-bit register for signal <sto_condition>.
+    Found 1-bit register for signal <busy>.
+    Found 1-bit register for signal <cmd_stop>.
+    Found 1-bit register for signal <al>.
+    Found 1-bit register for signal <cmd_ack>.
+    Found 1-bit register for signal <sda_chk>.
+    Found 1-bit register for signal <sSCL>.
+    Found 1-bit register for signal <sSDA>.
+    Found 1-bit register for signal <dSCL>.
+    Found 1-bit register for signal <dSDA>.
+    Found 1-bit register for signal <scl_oen>.
+    Found 1-bit register for signal <sda_oen>.
+    Found 1-bit register for signal <clk_en>.
+    Found 1-bit register for signal <dout>.
+    Found 1-bit register for signal <dscl_oen>.
+    Found finite state machine <FSM_1> for signal <c_state>.
+    -----------------------------------------------------------------------
+    | States             | 18                                             |
+    | Transitions        | 58                                             |
+    | Inputs             | 8                                              |
+    | Outputs            | 18                                             |
+    | Clock              | clk (rising_edge)                              |
+    | Reset              | nReset (negative)                              |
+    | Reset type         | asynchronous                                   |
+    | Reset State        | 00000000000000000                              |
+    | Encoding           | auto                                           |
+    | Implementation     | LUT                                            |
+    -----------------------------------------------------------------------
+    Found 16-bit subtractor for signal <cnt[15]_GND_6_o_sub_4_OUT> created at line 210.
+    Summary:
+	inferred   1 Adder/Subtractor(s).
+	inferred  32 D-type flip-flop(s).
+	inferred   7 Multiplexer(s).
+	inferred   1 Finite State Machine(s).
+Unit <i2c_master_bit_ctrl> synthesized.
+
+Synthesizing Unit <wb_inter1>.
+    Related source file is "D:\XJEN_XV6\demo\iic_usb3.0\wb_inter1.v".
+        IDLE = 6'b000001
+        PRER_L_W = 6'b000010
+        PRER_H_W = 6'b000011
+        CORE_EN = 6'b000100
+        PCA_ADR = 6'b000101
+        PCA_STA = 6'b000110
+        RD_SR0 = 6'b000111
+        PCA_DATA = 6'b001000
+        CR_WR0 = 6'b001001
+        RD_SR1 = 6'b001010
+        JUDGE_WR_RD = 6'b001011
+        WR_SLA_ADR = 6'b001100
+        STA_WR = 6'b001101
+        RD_SR2 = 6'b001110
+        WR_DATA = 6'b001111
+        CR_WR1 = 6'b010000
+        RD_SR3 = 6'b010001
+        WR_DATA_END = 6'b010010
+        CR_WR2 = 6'b010011
+        RD_SR4 = 6'b010100
+        WR_END = 6'b010101
+        RD_SLA_WR = 6'b010110
+        RD_STA_WR = 6'b010111
+        RD_SR5 = 6'b011000
+        WR_DATA0 = 6'b011001
+        CR_WR3 = 6'b011010
+        RD_SR6 = 6'b011011
+        DATA_END = 6'b011100
+        CR_WR4 = 6'b011101
+        RD_SR7 = 6'b011110
+        WAIT_2S = 6'b011111
+        SLA_RD = 6'b100000
+        RD_STA_WR1 = 6'b100001
+        RD_SR8 = 6'b100010
+        CR_WR5 = 6'b100011
+        RD_SR9 = 6'b100100
+        RD_DATA = 6'b100101
+        CR_WR6 = 6'b100110
+        RD_SR10 = 6'b100111
+        RD_DATA_END = 6'b101000
+        RD_END = 6'b101001
+        STOP = 6'b101010
+    Set property "syn_keep = 1" for signal <count6>.
+    Set property "syn_keep = 1" for signal <count7>.
+    Set property "syn_keep = 1" for signal <count8>.
+    Set property "syn_keep = 1" for signal <count28>.
+    Set property "syn_keep = 1" for signal <count29>.
+    Found 28-bit register for signal <wait_count>.
+    Found 3-bit register for signal <wr_end_count>.
+    Found 3-bit register for signal <rd_end_count>.
+    Found 2-bit register for signal <count0>.
+    Found 2-bit register for signal <count1>.
+    Found 2-bit register for signal <count2>.
+    Found 2-bit register for signal <count3>.
+    Found 2-bit register for signal <count4>.
+    Found 2-bit register for signal <count5>.
+    Found 2-bit register for signal <count6>.
+    Found 2-bit register for signal <count7>.
+    Found 2-bit register for signal <count8>.
+    Found 2-bit register for signal <count9>.
+    Found 2-bit register for signal <count10>.
+    Found 2-bit register for signal <count11>.
+    Found 2-bit register for signal <count12>.
+    Found 2-bit register for signal <count13>.
+    Found 2-bit register for signal <count14>.
+    Found 2-bit register for signal <count15>.
+    Found 2-bit register for signal <count16>.
+    Found 2-bit register for signal <count17>.
+    Found 2-bit register for signal <count19>.
+    Found 2-bit register for signal <count20>.
+    Found 2-bit register for signal <count21>.
+    Found 2-bit register for signal <count22>.
+    Found 2-bit register for signal <count23>.
+    Found 2-bit register for signal <count24>.
+    Found 2-bit register for signal <count25>.
+    Found 2-bit register for signal <count26>.
+    Found 2-bit register for signal <count27>.
+    Found 2-bit register for signal <count28>.
+    Found 2-bit register for signal <count29>.
+    Found 2-bit register for signal <count30>.
+    Found 2-bit register for signal <count31>.
+    Found 2-bit register for signal <count32>.
+    Found 2-bit register for signal <count33>.
+    Found 2-bit register for signal <count34>.
+    Found 2-bit register for signal <count35>.
+    Found 8-bit register for signal <count18>.
+    Found 6-bit register for signal <main_state>.
+    Found 1-bit register for signal <cyc_reg>.
+    Found 1-bit register for signal <cyc>.
+    Found 1-bit register for signal <stb>.
+    Found 1-bit register for signal <we>.
+    Found 1-bit register for signal <iic_fin>.
+    Found 3-bit register for signal <adr>.
+    Found 8-bit register for signal <fifo2_data>.
+    Found 8-bit register for signal <dout>.
+    Found 8-bit register for signal <rd_count>.
+    Found 8-bit register for signal <wr_count>.
+    Found 1-bit register for signal <wr_en>.
+    Found 9-bit register for signal <addr_a>.
+    Found 9-bit register for signal <addr_b>.
+    Found 8-bit subtractor for signal <byte_count[7]_GND_9_o_sub_114_OUT> created at line 405.
+    Found 8-bit adder for signal <byte_count[7]_GND_9_o_add_49_OUT> created at line 275.
+    Found 8-bit adder for signal <wr_count[7]_GND_9_o_add_167_OUT> created at line 645.
+    Found 8-bit adder for signal <rd_count[7]_GND_9_o_add_203_OUT> created at line 887.
+    Found 28-bit adder for signal <wait_count[27]_GND_9_o_add_229_OUT> created at line 970.
+    Found 3-bit adder for signal <wr_end_count[2]_GND_9_o_add_237_OUT> created at line 980.
+    Found 3-bit adder for signal <rd_end_count[2]_GND_9_o_add_246_OUT> created at line 989.
+    Found 2-bit adder for signal <count0[1]_GND_9_o_add_255_OUT> created at line 999.
+    Found 2-bit adder for signal <count1[1]_GND_9_o_add_264_OUT> created at line 1009.
+    Found 2-bit adder for signal <count2[1]_GND_9_o_add_273_OUT> created at line 1019.
+    Found 2-bit adder for signal <count3[1]_GND_9_o_add_282_OUT> created at line 1029.
+    Found 2-bit adder for signal <count4[1]_GND_9_o_add_291_OUT> created at line 1039.
+    Found 2-bit adder for signal <count5[1]_GND_9_o_add_300_OUT> created at line 1049.
+    Found 2-bit adder for signal <count6[1]_GND_9_o_add_309_OUT> created at line 1059.
+    Found 2-bit adder for signal <count7[1]_GND_9_o_add_318_OUT> created at line 1069.
+    Found 2-bit adder for signal <count8[1]_GND_9_o_add_327_OUT> created at line 1079.
+    Found 2-bit adder for signal <count9[1]_GND_9_o_add_336_OUT> created at line 1089.
+    Found 2-bit adder for signal <count10[1]_GND_9_o_add_345_OUT> created at line 1099.
+    Found 2-bit adder for signal <count11[1]_GND_9_o_add_354_OUT> created at line 1109.
+    Found 2-bit adder for signal <count12[1]_GND_9_o_add_363_OUT> created at line 1119.
+    Found 2-bit adder for signal <count13[1]_GND_9_o_add_372_OUT> created at line 1129.
+    Found 2-bit adder for signal <count14[1]_GND_9_o_add_381_OUT> created at line 1139.
+    Found 2-bit adder for signal <count15[1]_GND_9_o_add_390_OUT> created at line 1149.
+    Found 2-bit adder for signal <count16[1]_GND_9_o_add_399_OUT> created at line 1159.
+    Found 2-bit adder for signal <count17[1]_GND_9_o_add_408_OUT> created at line 1169.
+    Found 8-bit adder for signal <count18[7]_GND_9_o_add_417_OUT> created at line 1179.
+    Found 2-bit adder for signal <count19[1]_GND_9_o_add_426_OUT> created at line 1189.
+    Found 2-bit adder for signal <count20[1]_GND_9_o_add_435_OUT> created at line 1199.
+    Found 2-bit adder for signal <count21[1]_GND_9_o_add_444_OUT> created at line 1209.
+    Found 2-bit adder for signal <count22[1]_GND_9_o_add_453_OUT> created at line 1218.
+    Found 2-bit adder for signal <count23[1]_GND_9_o_add_462_OUT> created at line 1228.
+    Found 2-bit adder for signal <count24[1]_GND_9_o_add_471_OUT> created at line 1238.
+    Found 2-bit adder for signal <count25[1]_GND_9_o_add_480_OUT> created at line 1248.
+    Found 2-bit adder for signal <count26[1]_GND_9_o_add_489_OUT> created at line 1258.
+    Found 2-bit adder for signal <count27[1]_GND_9_o_add_498_OUT> created at line 1268.
+    Found 2-bit adder for signal <count28[1]_GND_9_o_add_507_OUT> created at line 1278.
+    Found 2-bit adder for signal <count29[1]_GND_9_o_add_516_OUT> created at line 1287.
+    Found 2-bit adder for signal <count30[1]_GND_9_o_add_525_OUT> created at line 1297.
+    Found 2-bit adder for signal <count31[1]_GND_9_o_add_534_OUT> created at line 1307.
+    Found 2-bit adder for signal <count32[1]_GND_9_o_add_543_OUT> created at line 1316.
+    Found 2-bit adder for signal <count33[1]_GND_9_o_add_552_OUT> created at line 1326.
+    Found 2-bit adder for signal <count34[1]_GND_9_o_add_561_OUT> created at line 1336.
+    Found 2-bit adder for signal <count35[1]_GND_9_o_add_570_OUT> created at line 1346.
+    Found 9-bit adder for signal <addr_a[8]_GND_9_o_add_581_OUT> created at line 1358.
+    Found 9-bit adder for signal <addr_b[8]_GND_9_o_add_585_OUT> created at line 1363.
+    Found 1-bit 45-to-1 multiplexer for signal <main_state[5]_PWR_7_o_Mux_141_o> created at line 177.
+WARNING:Xst:737 - Found 1-bit latch for signal <next_state<5>>. Latches may be generated from incomplete case or if statements. We do not recommend the use of latches in FPGA/CPLD designs, as they may lead to timing problems.
+WARNING:Xst:737 - Found 1-bit latch for signal <next_state<4>>. Latches may be generated from incomplete case or if statements. We do not recommend the use of latches in FPGA/CPLD designs, as they may lead to timing problems.
+WARNING:Xst:737 - Found 1-bit latch for signal <next_state<3>>. Latches may be generated from incomplete case or if statements. We do not recommend the use of latches in FPGA/CPLD designs, as they may lead to timing problems.
+WARNING:Xst:737 - Found 1-bit latch for signal <next_state<2>>. Latches may be generated from incomplete case or if statements. We do not recommend the use of latches in FPGA/CPLD designs, as they may lead to timing problems.
+WARNING:Xst:737 - Found 1-bit latch for signal <next_state<1>>. Latches may be generated from incomplete case or if statements. We do not recommend the use of latches in FPGA/CPLD designs, as they may lead to timing problems.
+WARNING:Xst:737 - Found 1-bit latch for signal <next_state<0>>. Latches may be generated from incomplete case or if statements. We do not recommend the use of latches in FPGA/CPLD designs, as they may lead to timing problems.
+    Found 8-bit comparator equal for signal <wr_count[7]_byte_count[7]_equal_51_o> created at line 275
+    Found 8-bit comparator greater for signal <wr_count[7]_byte_count[7]_LessThan_53_o> created at line 277
+    Found 8-bit comparator equal for signal <rd_count[7]_byte_count[7]_equal_115_o> created at line 405
+    Found 8-bit comparator greater for signal <rd_count[7]_byte_count[7]_LessThan_117_o> created at line 407
+    Found 3-bit comparator greater for signal <wr_end_count[2]_PWR_7_o_LessThan_237_o> created at line 979
+    Found 3-bit comparator greater for signal <rd_end_count[2]_PWR_7_o_LessThan_246_o> created at line 988
+    Found 2-bit comparator greater for signal <count0[1]_PWR_7_o_LessThan_255_o> created at line 998
+    Found 2-bit comparator greater for signal <count1[1]_PWR_7_o_LessThan_264_o> created at line 1008
+    Found 2-bit comparator greater for signal <count2[1]_PWR_7_o_LessThan_273_o> created at line 1018
+    Found 2-bit comparator greater for signal <count3[1]_PWR_7_o_LessThan_282_o> created at line 1028
+    Found 2-bit comparator greater for signal <count4[1]_PWR_7_o_LessThan_291_o> created at line 1038
+    Found 2-bit comparator greater for signal <count5[1]_PWR_7_o_LessThan_300_o> created at line 1048
+    Found 2-bit comparator greater for signal <count6[1]_PWR_7_o_LessThan_309_o> created at line 1058
+    Found 2-bit comparator greater for signal <count7[1]_PWR_7_o_LessThan_318_o> created at line 1068
+    Found 2-bit comparator greater for signal <count8[1]_PWR_7_o_LessThan_327_o> created at line 1078
+    Found 2-bit comparator greater for signal <count9[1]_PWR_7_o_LessThan_336_o> created at line 1088
+    Found 2-bit comparator greater for signal <count10[1]_PWR_7_o_LessThan_345_o> created at line 1098
+    Found 2-bit comparator greater for signal <count11[1]_PWR_7_o_LessThan_354_o> created at line 1108
+    Found 2-bit comparator greater for signal <count12[1]_PWR_7_o_LessThan_363_o> created at line 1118
+    Found 2-bit comparator greater for signal <count13[1]_PWR_7_o_LessThan_372_o> created at line 1128
+    Found 2-bit comparator greater for signal <count14[1]_PWR_7_o_LessThan_381_o> created at line 1138
+    Found 2-bit comparator greater for signal <count15[1]_PWR_7_o_LessThan_390_o> created at line 1148
+    Found 2-bit comparator greater for signal <count16[1]_PWR_7_o_LessThan_399_o> created at line 1158
+    Found 2-bit comparator greater for signal <count17[1]_PWR_7_o_LessThan_408_o> created at line 1168
+    Found 8-bit comparator greater for signal <count18[7]_GND_9_o_LessThan_417_o> created at line 1178
+    Found 2-bit comparator greater for signal <count19[1]_PWR_7_o_LessThan_426_o> created at line 1188
+    Found 2-bit comparator greater for signal <count20[1]_PWR_7_o_LessThan_435_o> created at line 1198
+    Found 2-bit comparator greater for signal <count21[1]_PWR_7_o_LessThan_444_o> created at line 1208
+    Found 2-bit comparator greater for signal <count22[1]_PWR_7_o_LessThan_453_o> created at line 1217
+    Found 2-bit comparator greater for signal <count23[1]_PWR_7_o_LessThan_462_o> created at line 1227
+    Found 2-bit comparator greater for signal <count24[1]_PWR_7_o_LessThan_471_o> created at line 1237
+    Found 2-bit comparator greater for signal <count25[1]_PWR_7_o_LessThan_480_o> created at line 1247
+    Found 2-bit comparator greater for signal <count26[1]_PWR_7_o_LessThan_489_o> created at line 1257
+    Found 2-bit comparator greater for signal <count27[1]_PWR_7_o_LessThan_498_o> created at line 1267
+    Found 2-bit comparator greater for signal <count28[1]_PWR_7_o_LessThan_507_o> created at line 1277
+    Found 2-bit comparator greater for signal <count29[1]_PWR_7_o_LessThan_516_o> created at line 1286
+    Found 2-bit comparator greater for signal <count30[1]_PWR_7_o_LessThan_525_o> created at line 1296
+    Found 2-bit comparator greater for signal <count31[1]_PWR_7_o_LessThan_534_o> created at line 1306
+    Found 2-bit comparator greater for signal <count32[1]_PWR_7_o_LessThan_543_o> created at line 1315
+    Found 2-bit comparator greater for signal <count33[1]_PWR_7_o_LessThan_552_o> created at line 1325
+    Found 2-bit comparator greater for signal <count34[1]_PWR_7_o_LessThan_561_o> created at line 1335
+    Found 2-bit comparator greater for signal <count35[1]_PWR_7_o_LessThan_570_o> created at line 1345
+INFO:Xst:2774 - HDL ADVISOR - KEEP property attached to signal count6 may hinder XST clustering optimizations.
+INFO:Xst:2774 - HDL ADVISOR - KEEP property attached to signal count7 may hinder XST clustering optimizations.
+INFO:Xst:2774 - HDL ADVISOR - KEEP property attached to signal count8 may hinder XST clustering optimizations.
+    Summary:
+	inferred  45 Adder/Subtractor(s).
+	inferred 177 D-type flip-flop(s).
+	inferred   6 Latch(s).
+	inferred  42 Comparator(s).
+	inferred 313 Multiplexer(s).
+Unit <wb_inter1> synthesized.
+
+Synthesizing Unit <usb_wr_rd>.
+    Related source file is "D:\XJEN_XV6\demo\iic_usb3.0\usb_wr_rd.v".
+        IDLE = 4'b0001
+        INST_RD_ADDR = 4'b0010
+        INST_RD_DATA = 4'b0011
+        WAIT = 4'b0100
+        JUDGE_W_R = 4'b0101
+        WR_WAIT = 4'b0110
+        WR_ADDR = 4'b0111
+        WR_DATA = 4'b1000
+        RD_ADDR = 4'b1001
+        RD_DATA = 4'b1010
+        RD_WAIT = 4'b1011
+        ER_RD_ADDR = 4'b1100
+        ER_RD_DATA = 4'b1101
+        STOP = 4'b1110
+    Set property "syn_keep = 1" for signal <usb_dq<31>>.
+    Set property "syn_keep = 1" for signal <usb_dq<30>>.
+    Set property "syn_keep = 1" for signal <usb_dq<29>>.
+    Set property "syn_keep = 1" for signal <usb_dq<28>>.
+    Set property "syn_keep = 1" for signal <usb_dq<27>>.
+    Set property "syn_keep = 1" for signal <usb_dq<26>>.
+    Set property "syn_keep = 1" for signal <usb_dq<25>>.
+    Set property "syn_keep = 1" for signal <usb_dq<24>>.
+    Set property "syn_keep = 1" for signal <usb_dq<23>>.
+    Set property "syn_keep = 1" for signal <usb_dq<22>>.
+    Set property "syn_keep = 1" for signal <usb_dq<21>>.
+    Set property "syn_keep = 1" for signal <usb_dq<20>>.
+    Set property "syn_keep = 1" for signal <usb_dq<19>>.
+    Set property "syn_keep = 1" for signal <usb_dq<18>>.
+    Set property "syn_keep = 1" for signal <usb_dq<17>>.
+    Set property "syn_keep = 1" for signal <usb_dq<16>>.
+    Set property "syn_keep = 1" for signal <usb_dq<15>>.
+    Set property "syn_keep = 1" for signal <usb_dq<14>>.
+    Set property "syn_keep = 1" for signal <usb_dq<13>>.
+    Set property "syn_keep = 1" for signal <usb_dq<12>>.
+    Set property "syn_keep = 1" for signal <usb_dq<11>>.
+    Set property "syn_keep = 1" for signal <usb_dq<10>>.
+    Set property "syn_keep = 1" for signal <usb_dq<9>>.
+    Set property "syn_keep = 1" for signal <usb_dq<8>>.
+    Set property "syn_keep = 1" for signal <usb_dq<7>>.
+    Set property "syn_keep = 1" for signal <usb_dq<6>>.
+    Set property "syn_keep = 1" for signal <usb_dq<5>>.
+    Set property "syn_keep = 1" for signal <usb_dq<4>>.
+    Set property "syn_keep = 1" for signal <usb_dq<3>>.
+    Set property "syn_keep = 1" for signal <usb_dq<2>>.
+    Set property "syn_keep = 1" for signal <usb_dq<1>>.
+    Set property "syn_keep = 1" for signal <usb_dq<0>>.
+    Set property "syn_keep = 1" for signal <usb_dq_out>.
+    Set property "syn_keep = 1" for signal <usb_dq_in>.
+    Set property "syn_keep = 1" for signal <usb_dq_in_reg>.
+    Set property "syn_keep = 1" for signal <main_state>.
+    Set property "syn_keep = 1" for signal <wait_count>.
+    Set property "syn_keep = 1" for signal <wr_count>.
+    Set property "syn_keep = 1" for signal <by_count<7>>.
+    Set property "syn_keep = 1" for signal <by_count<6:0>>.
+    Set property "syn_keep = 1" for signal <addr_a1>.
+    Set property "syn_keep = 1" for signal <addr_b1>.
+    Set property "syn_keep = 1" for signal <data_blk1>.
+    Set property "syn_keep = 1" for signal <addr_a>.
+    Set property "syn_keep = 1" for signal <addr_b>.
+WARNING:Xst:647 - Input <flagb> is never used. This port will be preserved and left unconnected if it belongs to a top-level block or it belongs to a sub-block and the hierarchy of this sub-block is preserved.
+WARNING:Xst:647 - Input <fifo2_we_plus> is never used. This port will be preserved and left unconnected if it belongs to a top-level block or it belongs to a sub-block and the hierarchy of this sub-block is preserved.
+INFO:Xst:3210 - "D:\XJEN_XV6\demo\iic_usb3.0\usb_wr_rd.v" line 425: Output port <doutb> of the instance <u_blk_8bit> is unconnected or connected to loadless signal.
+    Found 6-bit register for signal <state_count>.
+    Found 6-bit register for signal <addr_b2>.
+    Found 7-bit register for signal <addr_a>.
+    Found 9-bit register for signal <addr_b>.
+    Found 8-bit register for signal <addr_a2>.
+    Found 32-bit register for signal <usb_dq_in_reg>.
+    Found 1-bit register for signal <con_start>.
+    Found 4-bit register for signal <main_state>.
+    Found 1-bit register for signal <slcs>.
+    Found 1-bit register for signal <sloe>.
+    Found 1-bit register for signal <slwr>.
+    Found 1-bit register for signal <slrd>.
+    Found 1-bit register for signal <pktend>.
+    Found 2-bit register for signal <usb_addr>.
+    Found 1-bit register for signal <iic_start>.
+    Found 32-bit register for signal <usb_dq_out>.
+    Found 8-bit register for signal <byte_count>.
+    Found 4-bit register for signal <inst_wr_rd>.
+    Found 7-bit register for signal <sla_adr>.
+    Found 3-bit register for signal <wait_count>.
+    Found 8-bit register for signal <wr_count>.
+    Found 1-bit register for signal <fifo1_rd_en_reg>.
+    Found 1-bit register for signal <slrd_reg>.
+    Found 1-bit register for signal <slrd_reg1>.
+    Found 1-bit register for signal <wr_en>.
+    Found 9-bit register for signal <addr_a1>.
+    Found 9-bit register for signal <addr_b1>.
+    Found 8-bit subtractor for signal <by_count[7]_GND_18_o_sub_35_OUT> created at line 200.
+    Found 8-bit subtractor for signal <by_count[7]_GND_18_o_sub_44_OUT> created at line 287.
+    Found 8-bit adder for signal <n0181> created at line 135.
+    Found 7-bit adder for signal <n0238[6:0]> created at line 135.
+    Found 8-bit adder for signal <n0226> created at line 135.
+    Found 6-bit adder for signal <state_count[5]_GND_18_o_add_13_OUT> created at line 149.
+    Found 3-bit adder for signal <wait_count[2]_GND_18_o_add_66_OUT> created at line 344.
+    Found 8-bit adder for signal <wr_count[7]_GND_18_o_add_81_OUT> created at line 360.
+    Found 7-bit adder for signal <addr_a[6]_GND_18_o_add_99_OUT> created at line 390.
+    Found 9-bit adder for signal <addr_b[8]_GND_18_o_add_106_OUT> created at line 400.
+    Found 9-bit adder for signal <addr_a1[8]_GND_18_o_add_112_OUT> created at line 407.
+    Found 9-bit adder for signal <addr_b1[8]_GND_18_o_add_116_OUT> created at line 412.
+    Found 8-bit adder for signal <addr_a2[7]_GND_18_o_add_121_OUT> created at line 443.
+    Found 6-bit adder for signal <addr_b2[5]_GND_18_o_add_132_OUT> created at line 455.
+    Found 4-bit 15-to-1 multiplexer for signal <nxt_state> created at line 164.
+    Found 1-bit tristate buffer for signal <usb_dq<31>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<30>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<29>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<28>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<27>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<26>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<25>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<24>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<23>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<22>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<21>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<20>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<19>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<18>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<17>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<16>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<15>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<14>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<13>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<12>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<11>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<10>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<9>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<8>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<7>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<6>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<5>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<4>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<3>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<2>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<1>> created at line 130
+    Found 1-bit tristate buffer for signal <usb_dq<0>> created at line 130
+    Found 6-bit comparator lessequal for signal <n0048> created at line 154
+    Found 8-bit comparator equal for signal <wr_count[7]_by_count[7]_equal_36_o> created at line 200
+    Found 8-bit comparator not equal for signal <wr_count[7]_by_count[7]_equal_45_o> created at line 287
+    Summary:
+	inferred  14 Adder/Subtractor(s).
+	inferred 165 D-type flip-flop(s).
+	inferred   3 Comparator(s).
+	inferred  33 Multiplexer(s).
+	inferred  32 Tristate(s).
+Unit <usb_wr_rd> synthesized.
+
+Synthesizing Unit <sys_100m_40m>.
+    Related source file is "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v".
+INFO:Xst:3210 - "D:\XJEN_XV6\demo\iic_usb3.0\sys_200m_100m.v" line 37: Output port <LOCKED> of the instance <pll_inst> is unconnected or connected to loadless signal.
+    Summary:
+	no macro.
+Unit <sys_100m_40m> synthesized.
+
+Synthesizing Unit <pll_200m_100m_40m>.
+    Related source file is "D:\XJEN_XV6\demo\iic_usb3.0\pll_200m_100m_40m.v".
+    Summary:
+	no macro.
+Unit <pll_200m_100m_40m> synthesized.
+
+=========================================================================
+HDL Synthesis Report
+
+Macro Statistics
+# Adders/Subtractors                                   : 62
+ 16-bit subtractor                                     : 1
+ 2-bit adder                                           : 35
+ 28-bit adder                                          : 1
+ 3-bit adder                                           : 3
+ 3-bit subtractor                                      : 1
+ 5-bit adder                                           : 1
+ 6-bit adder                                           : 2
+ 7-bit adder                                           : 2
+ 8-bit adder                                           : 8
+ 8-bit subtractor                                      : 3
+ 9-bit adder                                           : 5
+# Registers                                            : 127
+ 1-bit register                                        : 55
+ 16-bit register                                       : 2
+ 2-bit register                                        : 36
+ 28-bit register                                       : 1
+ 3-bit register                                        : 5
+ 32-bit register                                       : 2
+ 4-bit register                                        : 3
+ 5-bit register                                        : 1
+ 6-bit register                                        : 3
+ 7-bit register                                        : 2
+ 8-bit register                                        : 12
+ 9-bit register                                        : 5
+# Latches                                              : 6
+ 1-bit latch                                           : 6
+# Comparators                                          : 47
+ 2-bit comparator greater                              : 35
+ 3-bit comparator greater                              : 2
+ 5-bit comparator greater                              : 2
+ 6-bit comparator lessequal                            : 1
+ 8-bit comparator equal                                : 3
+ 8-bit comparator greater                              : 3
+ 8-bit comparator not equal                            : 1
+# Multiplexers                                         : 386
+ 1-bit 2-to-1 multiplexer                              : 238
+ 1-bit 4-to-1 multiplexer                              : 1
+ 1-bit 45-to-1 multiplexer                             : 1
+ 16-bit 2-to-1 multiplexer                             : 2
+ 2-bit 2-to-1 multiplexer                              : 74
+ 28-bit 2-to-1 multiplexer                             : 1
+ 3-bit 2-to-1 multiplexer                              : 24
+ 4-bit 15-to-1 multiplexer                             : 1
+ 4-bit 2-to-1 multiplexer                              : 10
+ 6-bit 2-to-1 multiplexer                              : 2
+ 7-bit 2-to-1 multiplexer                              : 1
+ 8-bit 2-to-1 multiplexer                              : 29
+ 8-bit 8-to-1 multiplexer                              : 1
+ 9-bit 2-to-1 multiplexer                              : 1
+# Tristates                                            : 34
+ 1-bit tristate buffer                                 : 34
+# FSMs                                                 : 2
+
+=========================================================================
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<21> and usb_dq<21>1 usb_dq<21>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<20> and usb_dq<20>1 usb_dq<20>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<19> and usb_dq<19>1 usb_dq<19>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<18> and usb_dq<18>1 usb_dq<18>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<17> and usb_dq<17>1 usb_dq<17>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<16> and usb_dq<16>1 usb_dq<16>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<15> and usb_dq<15>1 usb_dq<15>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<14> and usb_dq<14>1 usb_dq<14>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<13> and usb_dq<13>1 usb_dq<13>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<12> and usb_dq<12>1 usb_dq<12>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<11> and usb_dq<11>1 usb_dq<11>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<10> and usb_dq<10>1 usb_dq<10>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<9> and usb_dq<9>1 usb_dq<9>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<8> and usb_dq<8>1 usb_dq<8>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<7> and usb_dq<7>1 usb_dq<7>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<6> and usb_dq<6>1 usb_dq<6>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<5> and usb_dq<5>1 usb_dq<5>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<4> and usb_dq<4>1 usb_dq<4>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<3> and usb_dq<3>1 usb_dq<3>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<2> and usb_dq<2>1 usb_dq<2>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<1> and usb_dq<1>1 usb_dq<1>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<0> and usb_dq<0>1 usb_dq<0>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<31>1 and usb_dq_in<31> usb_dq_in<31> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<30>1 and usb_dq_in<30> usb_dq_in<30> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<29>1 and usb_dq_in<29> usb_dq_in<29> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<28>1 and usb_dq_in<28> usb_dq_in<28> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<27>1 and usb_dq_in<27> usb_dq_in<27> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<26>1 and usb_dq_in<26> usb_dq_in<26> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<25>1 and usb_dq_in<25> usb_dq_in<25> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<24>1 and usb_dq_in<24> usb_dq_in<24> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<23>1 and usb_dq_in<23> usb_dq_in<23> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<22>1 and usb_dq_in<22> usb_dq_in<22> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<21> and usb_dq_in<21> usb_dq_in<21> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<20> and usb_dq_in<20> usb_dq_in<20> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<19> and usb_dq_in<19> usb_dq_in<19> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<18> and usb_dq_in<18> usb_dq_in<18> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<17> and usb_dq_in<17> usb_dq_in<17> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<16> and usb_dq_in<16> usb_dq_in<16> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<15> and usb_dq_in<15> usb_dq_in<15> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<14> and usb_dq_in<14> usb_dq_in<14> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<13> and usb_dq_in<13> usb_dq_in<13> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<12> and usb_dq_in<12> usb_dq_in<12> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<11> and usb_dq_in<11> usb_dq_in<11> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<10> and usb_dq_in<10> usb_dq_in<10> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<9> and usb_dq_in<9> usb_dq_in<9> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<8> and usb_dq_in<8> usb_dq_in<8> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<7> and usb_dq_in<7> usb_dq_in<7> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<6> and usb_dq_in<6> usb_dq_in<6> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<5> and usb_dq_in<5> usb_dq_in<5> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<4> and usb_dq_in<4> usb_dq_in<4> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<3> and usb_dq_in<3> usb_dq_in<3> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<2> and usb_dq_in<2> usb_dq_in<2> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<1> and usb_dq_in<1> usb_dq_in<1> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<0> and usb_dq_in<0> usb_dq_in<0> signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<31> and usb_dq<31>1 usb_dq<31>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<30> and usb_dq<30>1 usb_dq<30>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<29> and usb_dq<29>1 usb_dq<29>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<28> and usb_dq<28>1 usb_dq<28>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<27> and usb_dq<27>1 usb_dq<27>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<26> and usb_dq<26>1 usb_dq<26>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<25> and usb_dq<25>1 usb_dq<25>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<24> and usb_dq<24>1 usb_dq<24>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<23> and usb_dq<23>1 usb_dq<23>1 signal will be lost.
+WARNING:Xst:638 - in unit usb_wr_rd Conflict on KEEP property on signal usb_dq<22> and usb_dq<22>1 usb_dq<22>1 signal will be lost.
+WARNING:Xst:638 - in unit i2c_master_top Conflict on KEEP property on signal i2c_busy and sr<6> sr<6> signal will be lost.
+WARNING:Xst:638 - in unit i2c_master_top Conflict on KEEP property on signal al and sr<5> sr<5> signal will be lost.
+WARNING:Xst:638 - in unit i2c_master_top Conflict on KEEP property on signal rxack and sr<7> sr<7> signal will be lost.
+WARNING:Xst:638 - in unit i2c_master_top Conflict on KEEP property on signal tip and sr<1> sr<1> signal will be lost.
+WARNING:Xst:638 - in unit i2c_master_top Conflict on KEEP property on signal irq_flag and sr<0> sr<0> signal will be lost.
+WARNING:Xst:638 - in unit IIC_MAIN Conflict on KEEP property on signal scl and scl_i scl_i signal will be lost.
+WARNING:Xst:638 - in unit IIC_MAIN Conflict on KEEP property on signal sda and sda_i sda_i signal will be lost.
+
+=========================================================================
+*                       Advanced HDL Synthesis                          *
+=========================================================================
+
+Reading core <blk_32_8.ngc>.
+Reading core <blk_8bit.ngc>.
+Reading core <blk_8_32.ngc>.
+Reading core <blk_8.ngc>.
+Loading core <blk_32_8> for timing and area information for instance <u_blk_32_8>.
+Loading core <blk_8bit> for timing and area information for instance <u_blk_8bit>.
+Loading core <blk_8_32> for timing and area information for instance <u_blk_8_32>.
+Loading core <blk_8> for timing and area information for instance <u_blk_8>.
+
+Synthesizing (advanced) Unit <IIC_MAIN>.
+The following registers are absorbed into counter <count>: 1 register on signal <count>.
+Unit <IIC_MAIN> synthesized (advanced).
+
+Synthesizing (advanced) Unit <i2c_master_bit_ctrl>.
+Unit <i2c_master_bit_ctrl> synthesized (advanced).
+
+Synthesizing (advanced) Unit <i2c_master_byte_ctrl>.
+Unit <i2c_master_byte_ctrl> synthesized (advanced).
+
+Synthesizing (advanced) Unit <usb_wr_rd>.
+The following registers are absorbed into counter <state_count>: 1 register on signal <state_count>.
+The following registers are absorbed into counter <addr_a2>: 1 register on signal <addr_a2>.
+The following registers are absorbed into counter <addr_b2>: 1 register on signal <addr_b2>.
+Unit <usb_wr_rd> synthesized (advanced).
+
+Synthesizing (advanced) Unit <wb_inter1>.
+The following registers are absorbed into counter <wait_count>: 1 register on signal <wait_count>.
+The following registers are absorbed into counter <addr_b>: 1 register on signal <addr_b>.
+The following registers are absorbed into counter <wr_count>: 1 register on signal <wr_count>.
+The following registers are absorbed into counter <addr_a>: 1 register on signal <addr_a>.
+Unit <wb_inter1> synthesized (advanced).
+
+=========================================================================
+Advanced HDL Synthesis Report
+
+Macro Statistics
+# Adders/Subtractors                                   : 53
+ 16-bit subtractor                                     : 1
+ 2-bit adder                                           : 35
+ 3-bit adder                                           : 3
+ 3-bit subtractor                                      : 1
+ 7-bit adder                                           : 1
+ 8-bit adder                                           : 5
+ 8-bit adder carry in                                  : 1
+ 8-bit subtractor                                      : 3
+ 9-bit adder                                           : 3
+# Counters                                             : 8
+ 28-bit up counter                                     : 1
+ 5-bit up counter                                      : 1
+ 6-bit up counter                                      : 2
+ 8-bit up counter                                      : 2
+ 9-bit up counter                                      : 2
+# Registers                                            : 377
+ Flip-Flops                                            : 377
+# Comparators                                          : 47
+ 2-bit comparator greater                              : 35
+ 3-bit comparator greater                              : 2
+ 5-bit comparator greater                              : 2
+ 6-bit comparator lessequal                            : 1
+ 8-bit comparator equal                                : 3
+ 8-bit comparator greater                              : 3
+ 8-bit comparator not equal                            : 1
+# Multiplexers                                         : 388
+ 1-bit 2-to-1 multiplexer                              : 238
+ 1-bit 4-to-1 multiplexer                              : 1
+ 1-bit 45-to-1 multiplexer                             : 1
+ 1-bit 8-to-1 multiplexer                              : 8
+ 16-bit 2-to-1 multiplexer                             : 2
+ 2-bit 2-to-1 multiplexer                              : 74
+ 3-bit 2-to-1 multiplexer                              : 24
+ 4-bit 15-to-1 multiplexer                             : 1
+ 4-bit 2-to-1 multiplexer                              : 10
+ 7-bit 2-to-1 multiplexer                              : 1
+ 8-bit 2-to-1 multiplexer                              : 27
+ 9-bit 2-to-1 multiplexer                              : 1
+# FSMs                                                 : 2
+
+=========================================================================
+
+=========================================================================
+*                         Low Level Synthesis                           *
+=========================================================================
+Analyzing FSM <MFsm> for best encoding.
+Optimizing FSM <i2c_top/byte_controller/FSM_0> on signal <c_state[1:5]> with user encoding.
+-------------------
+ State | Encoding
+-------------------
+ 00000 | 00000
+ 00001 | 00001
+ 00100 | 00100
+ 00010 | 00010
+ 01000 | 01000
+ 10000 | 10000
+-------------------
+Analyzing FSM <MFsm> for best encoding.
+Optimizing FSM <i2c_top/byte_controller/bit_controller/FSM_1> on signal <c_state[1:5]> with sequential encoding.
+-------------------------------
+ State             | Encoding
+-------------------------------
+ 00000000000000000 | 00000
+ 00000000000000001 | 00001
+ 00000000000000010 | 00010
+ 00000000000000100 | 00011
+ 00000000000001000 | 00100
+ 00000000000010000 | 00101
+ 00000000000100000 | 00110
+ 00000000001000000 | 00111
+ 00000000010000000 | 01000
+ 00000000100000000 | 01001
+ 00000001000000000 | 01010
+ 00000010000000000 | 01011
+ 00000100000000000 | 01100
+ 00001000000000000 | 01101
+ 00010000000000000 | 01110
+ 00100000000000000 | 01111
+ 01000000000000000 | 10000
+ 10000000000000000 | 10001
+-------------------------------
+INFO:Xst:2261 - The FF/Latch <usb_addr_0> in Unit <usb_wr_rd> is equivalent to the following FF/Latch, which will be removed : <usb_addr_1> 
+WARNING:Xst:2041 - Unit IIC_MAIN: 1 internal tristate is replaced by logic (pull-up yes): N3.
+
+Optimizing unit <sys_100m_40m> ...
+
+Optimizing unit <pll_200m_100m_40m> ...
+
+Optimizing unit <IIC_MAIN> ...
+
+Optimizing unit <usb_wr_rd> ...
+
+Optimizing unit <i2c_master_top> ...
+
+Optimizing unit <i2c_master_byte_ctrl> ...
+
+Optimizing unit <i2c_master_bit_ctrl> ...
+
+Optimizing unit <wb_inter1> ...
+INFO:Xst:2261 - The FF/Latch <cyc> in Unit <wb_inter1> is equivalent to the following FF/Latch, which will be removed : <stb> 
+WARNING:Xst:1710 - FF/Latch <count18_7> (without init value) has a constant value of 0 in block <wb_inter1>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1710 - FF/Latch <count18_2> (without init value) has a constant value of 0 in block <wb_inter1>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <count18_3> (without init value) has a constant value of 0 in block <wb_inter1>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <count18_4> (without init value) has a constant value of 0 in block <wb_inter1>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <count18_5> (without init value) has a constant value of 0 in block <wb_inter1>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <count18_6> (without init value) has a constant value of 0 in block <wb_inter1>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:1895 - Due to other FF/Latch trimming, FF/Latch <count18_7> (without init value) has a constant value of 0 in block <wb_inter1>. This FF/Latch will be trimmed during the optimization process.
+WARNING:Xst:2677 - Node <wb_inta_o> of sequential type is unconnected in block <i2c_top>.
+WARNING:Xst:2677 - Node <wb_ack_o> of sequential type is unconnected in block <i2c_top>.
+INFO:Xst:2261 - The FF/Latch <cyc> in Unit <u_wb_inter> is equivalent to the following FF/Latch, which will be removed : <stb> 
+
+Mapping all equations...
+Building and optimizing final netlist ...
+Found area constraint ratio of 100 (+ 5) on block IIC_MAIN, actual ratio is 0.
+
+Final Macro Processing ...
+
+Processing Unit <u_usb_wr_rd> :
+	Found 2-bit shift register for signal <slrd_reg1>.
+Unit <u_usb_wr_rd> processed.
+
+=========================================================================
+Final Register Report
+
+Macro Statistics
+# Registers                                            : 454
+ Flip-Flops                                            : 454
+# Shift Registers                                      : 1
+ 2-bit shift register                                  : 1
+
+=========================================================================
+
+=========================================================================
+*                           Partition Report                            *
+=========================================================================
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+=========================================================================
+*                            Design Summary                             *
+=========================================================================
+
+Top Level Output File Name         : IIC_MAIN.ngc
+
+Primitive and Black Box Usage:
+------------------------------
+# BELS                             : 918
+#      GND                         : 9
+#      INV                         : 30
+#      LUT1                        : 15
+#      LUT2                        : 46
+#      LUT3                        : 120
+#      LUT4                        : 67
+#      LUT5                        : 125
+#      LUT6                        : 333
+#      MUXCY                       : 72
+#      MUXF7                       : 15
+#      VCC                         : 8
+#      XORCY                       : 78
+# FlipFlops/Latches                : 461
+#      FD                          : 42
+#      FDC                         : 188
+#      FDCE                        : 74
+#      FDE                         : 111
+#      FDP                         : 6
+#      FDPE                        : 18
+#      FDR                         : 4
+#      FDRE                        : 8
+#      FDS                         : 4
+#      LD                          : 6
+# RAMS                             : 4
+#      RAMB18E1                    : 2
+#      RAMB36E1                    : 2
+# Shift Registers                  : 1
+#      SRLC16E                     : 1
+# Clock Buffers                    : 4
+#      BUFG                        : 4
+# IO Buffers                       : 60
+#      IBUF                        : 2
+#      IBUFGDS                     : 1
+#      IOBUF                       : 33
+#      OBUF                        : 23
+#      OBUFT                       : 1
+# Others                           : 1
+#      MMCM_ADV                    : 1
+
+Device utilization summary:
+---------------------------
+
+Selected Device : 6vlx130tff1156-1 
+
+
+Slice Logic Utilization: 
+ Number of Slice Registers:             461  out of  160000     0%  
+ Number of Slice LUTs:                  737  out of  80000     0%  
+    Number used as Logic:               736  out of  80000     0%  
+    Number used as Memory:                1  out of  27840     0%  
+       Number used as SRL:                1
+
+Slice Logic Distribution: 
+ Number of LUT Flip Flop pairs used:    868
+   Number with an unused Flip Flop:     407  out of    868    46%  
+   Number with an unused LUT:           131  out of    868    15%  
+   Number of fully used LUT-FF pairs:   330  out of    868    38%  
+   Number of unique control sets:        38
+
+IO Utilization: 
+ Number of IOs:                          62
+ Number of bonded IOBs:                  59  out of    600     9%  
+
+Specific Feature Utilization:
+ Number of Block RAM/FIFO:                3  out of    264     1%  
+    Number using Block RAM only:          3
+ Number of BUFG/BUFGCTRLs:                4  out of     32    12%  
+
+---------------------------
+Partition Resource Summary:
+---------------------------
+
+  No Partitions were found in this design.
+
+---------------------------
+
+
+=========================================================================
+Timing Report
+
+NOTE: THESE TIMING NUMBERS ARE ONLY A SYNTHESIS ESTIMATE.
+      FOR ACCURATE TIMING INFORMATION PLEASE REFER TO THE TRACE REPORT
+      GENERATED AFTER PLACE-and-ROUTE.
+
+Clock Information:
+------------------
+-----------------------------------------------------------------------------------------------+---------------------------------+-------+
+Clock Signal                                                                                   | Clock buffer(FF name)           | Load  |
+-----------------------------------------------------------------------------------------------+---------------------------------+-------+
+sys_clk_p                                                                                      | MMCM_ADV:CLKOUT0                | 454   |
+sys_clk_p                                                                                      | MMCM_ADV:CLKOUT1                | 6     |
+u_wb_inter/main_state[5]_PWR_9_o_Mux_132_o(u_wb_inter/Mmux_main_state[5]_PWR_9_o_Mux_132_o15:O)| NONE(*)(u_wb_inter/next_state_5)| 6     |
+-----------------------------------------------------------------------------------------------+---------------------------------+-------+
+(*) This 1 clock signal(s) are generated by combinatorial logic,
+and XST is not able to identify which are the primary clock signals.
+Please use the CLOCK_SIGNAL constraint to specify the clock signal(s) generated by combinatorial logic.
+INFO:Xst:2169 - HDL ADVISOR - Some clock signals were not automatically buffered by XST with BUFG/BUFR resources. Please use the buffer_type constraint in order to insert these buffers to the clock signals to help prevent skew problems.
+
+Asynchronous Control Signals Information:
+----------------------------------------
+-----------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+Control Signal                                             | Buffer(FF name)                                                                                                                                                | Load  |
+-----------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+u_usb_wr_rd/fifo1_rd_en_reg(u_usb_wr_rd/fifo1_rd_en_reg:Q) | NONE(u_usb_wr_rd/u_blk_8bit/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_noinit.ram/NO_BMM_INFO.SDP.WIDE_PRIM18.ram)  | 4     |
+u_wb_inter/wr_en(u_wb_inter/wr_en:Q)                       | NONE(u_wb_inter/u_blk_8/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_noinit.ram/NO_BMM_INFO.SDP.WIDE_PRIM18.ram)      | 4     |
+u_usb_wr_rd/u_blk_32_8/N1(u_usb_wr_rd/u_blk_32_8/XST_GND:G)| NONE(u_usb_wr_rd/u_blk_32_8/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_noinit.ram/NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram)| 2     |
+u_usb_wr_rd/u_blk_8_32/N1(u_usb_wr_rd/u_blk_8_32/XST_GND:G)| NONE(u_usb_wr_rd/u_blk_8_32/U0/xst_blk_mem_generator/gnativebmg.native_blk_mem_gen/valid.cstr/ramloop[0].ram.r/v6_noinit.ram/NO_BMM_INFO.SDP.SIMPLE_PRIM36.ram)| 2     |
+-----------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------+-------+
+
+Timing Summary:
+---------------
+Speed Grade: -1
+
+   Minimum period: 2.529ns (Maximum Frequency: 395.457MHz)
+   Minimum input arrival time before clock: 3.037ns
+   Maximum output required time after clock: 3.882ns
+   Maximum combinational path delay: No path found
+
+Timing Details:
+---------------
+All values displayed in nanoseconds (ns)
+
+=========================================================================
+Timing constraint: Default period analysis for Clock 'sys_clk_p'
+  Clock period: 2.529ns (frequency: 395.457MHz)
+  Total number of paths / destination ports: 22344 / 1045
+-------------------------------------------------------------------------
+Delay:               5.057ns (Levels of Logic = 7)
+  Source:            u_usb_wr_rd/byte_count_2 (FF)
+  Destination:       u_usb_wr_rd/slcs (FF)
+  Source Clock:      sys_clk_p rising 0.5X
+  Destination Clock: sys_clk_p rising 0.5X
+
+  Data Path: u_usb_wr_rd/byte_count_2 to u_usb_wr_rd/slcs
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDE:C->Q             27   0.375   0.926  byte_count_2 (byte_count_2)
+     LUT6:I1->O            4   0.068   0.437  Madd_n0226_Madd_xor<4>1111 (Madd_n0226_Madd_xor<4>111)
+     LUT6:I5->O            1   0.068   0.491  wr_count[7]_by_count[7]_equal_36_o84_SW1 (N43)
+     LUT5:I3->O            8   0.068   0.537  wr_count[7]_by_count[7]_equal_36_o84 (wr_count[7]_by_count[7]_equal_36_o84)
+     LUT6:I4->O            1   0.068   0.000  wr_count[7]_by_count[7]_equal_36_o89_SW2_G (N98)
+     MUXF7:I1->O           1   0.248   0.417  wr_count[7]_by_count[7]_equal_36_o89_SW2 (N71)
+     LUT5:I4->O           10   0.068   0.550  Mmux_nxt_state53 (Mmux_nxt_state52)
+     LUT6:I4->O            2   0.068   0.405  _n0337_inv1 (_n0337_inv)
+     FDE:CE                    0.263          slcs
+    ----------------------------------------
+    Total                      5.057ns (1.294ns logic, 3.763ns route)
+                                       (25.6% logic, 74.4% route)
+
+=========================================================================
+Timing constraint: Default OFFSET IN BEFORE for Clock 'sys_clk_p'
+  Total number of paths / destination ports: 81 / 17
+-------------------------------------------------------------------------
+Offset:              3.037ns (Levels of Logic = 6)
+  Source:            flaga (PAD)
+  Destination:       u_usb_wr_rd/usb_addr_0 (FF)
+  Destination Clock: sys_clk_p rising 0.5X
+
+  Data Path: flaga to u_usb_wr_rd/usb_addr_0
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     IBUF:I->O             7   0.003   0.815  flaga_IBUF (flaga_IBUF)
+     begin scope: 'u_usb_wr_rd:flaga'
+     LUT6:I1->O            1   0.068   0.417  Mmux_nxt_state3_SW0 (N2)
+     LUT6:I5->O           17   0.068   0.744  Mmux_nxt_state3 (nxt_state<1>)
+     LUT5:I1->O            1   0.068   0.775  usb_addr_0_rstpot_SW1 (N56)
+     LUT6:I1->O            1   0.068   0.000  usb_addr_0_rstpot (usb_addr_0_rstpot)
+     FD:D                      0.011          usb_addr_0
+    ----------------------------------------
+    Total                      3.037ns (0.286ns logic, 2.751ns route)
+                                       (9.4% logic, 90.6% route)
+
+=========================================================================
+Timing constraint: Default OFFSET OUT AFTER for Clock 'sys_clk_p'
+  Total number of paths / destination ports: 192 / 55
+-------------------------------------------------------------------------
+Offset:              3.882ns (Levels of Logic = 6)
+  Source:            u_usb_wr_rd/usb_dq_in_reg_3 (FF)
+  Destination:       debug (PAD)
+  Source Clock:      sys_clk_p rising 0.5X
+
+  Data Path: u_usb_wr_rd/usb_dq_in_reg_3 to debug
+                                Gate     Net
+    Cell:in->out      fanout   Delay   Delay  Logical Name (Net Name)
+    ----------------------------------------  ------------
+     FDC:C->Q              3   0.375   0.792  usb_dq_in_reg_3 (usb_dq_in_reg<3>)
+     LUT6:I0->O            1   0.068   0.775  debug6 (debug6)
+     LUT6:I1->O            1   0.068   0.775  debug7 (debug7)
+     LUT5:I0->O            1   0.068   0.491  debug8 (debug)
+     end scope: 'u_usb_wr_rd:debug'
+     LUT5:I3->O            1   0.068   0.399  debug1 (debug_OBUF)
+     OBUF:I->O                 0.003          debug_OBUF (debug)
+    ----------------------------------------
+    Total                      3.882ns (0.650ns logic, 3.232ns route)
+                                       (16.7% logic, 83.3% route)
+
+=========================================================================
+
+Cross Clock Domains Report:
+--------------------------
+
+Clock to Setup on destination clock sys_clk_p
+------------------------------------------+---------+---------+---------+---------+
+                                          | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock                              |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+------------------------------------------+---------+---------+---------+---------+
+sys_clk_p                                 |    5.057|         |         |         |
+u_wb_inter/main_state[5]_PWR_9_o_Mux_132_o|         |    3.686|         |         |
+------------------------------------------+---------+---------+---------+---------+
+
+Clock to Setup on destination clock u_wb_inter/main_state[5]_PWR_9_o_Mux_132_o
+---------------+---------+---------+---------+---------+
+               | Src:Rise| Src:Fall| Src:Rise| Src:Fall|
+Source Clock   |Dest:Rise|Dest:Rise|Dest:Fall|Dest:Fall|
+---------------+---------+---------+---------+---------+
+sys_clk_p      |         |         |    6.753|         |
+---------------+---------+---------+---------+---------+
+
+=========================================================================
+
+
+Total REAL time to Xst completion: 93.00 secs
+Total CPU time to Xst completion: 92.73 secs
+ 
+--> 
+
+Total memory usage is 162376 kilobytes
+
+Number of errors   :    0 (   0 filtered)
+Number of warnings :  113 (   0 filtered)
+Number of infos    :   15 (   0 filtered)
+

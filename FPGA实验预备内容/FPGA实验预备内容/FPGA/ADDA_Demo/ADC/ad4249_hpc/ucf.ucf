@@ -1,0 +1,93 @@
+NET  "sys_clk_p"                                IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET  "sys_clk_n"                                IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+
+NET  "sys_clk_p"           LOC = "J9" ;
+NET  "sys_clk_n"           LOC = "H9" ;
+
+
+NET "sys_clk_p" TNM_NET = TNM_clk_200m;
+TIMESPEC "TS_clk_200m" = PERIOD "TNM_clk_200m" 5 ns ;
+
+NET "clk_40m" LOC = L23;
+NET "clk_40m" IOSTANDARD = LVCMOS25 ;
+
+NET "dco_p" LOC = AF20;
+NET "dco_p" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "dco_n" LOC = AF21;
+NET "dco_n" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "dco_p" TNM_NET = TNM_dco_p;
+TIMESPEC "TS_dco_p" = PERIOD "TNM_dco_p" 4 ns ;
+
+NET "da0_p"  LOC = AK22;
+NET "da0_n"  LOC = AJ22;
+NET "da2_p"  LOC = AF19;
+NET "da2_n"  LOC = AE19;
+NET "da4_p"  LOC = AG20;
+NET "da4_n"  LOC = AG21;
+NET "da6_p"  LOC = AK19;
+NET "da6_n"  LOC = AL19;
+NET "da8_p"  LOC = AK21;
+NET "da8_n"  LOC = AJ21;
+NET "da10_p" LOC = AN19;
+NET "da10_n" LOC = AN20;
+NET "da12_p" LOC = AP19;
+NET "da12_n" LOC = AN18;
+
+NET "db0_p"  LOC = AC20;
+NET "db0_n"  LOC = AD20;
+NET "db2_p"  LOC = AG22;
+NET "db2_n"  LOC = AH22;
+NET "db4_p"  LOC = AM20;
+NET "db4_n"  LOC = AL20;
+NET "db6_p"  LOC = AC19;
+NET "db6_n"  LOC = AD19;
+NET "db8_p"  LOC = AM18;
+NET "db8_n"  LOC = AL18;
+NET "db10_p" LOC = AM21;
+NET "db10_n" LOC = AL21;
+NET "db12_p" LOC = AM22;
+NET "db12_n" LOC = AN22;
+
+NET "da0_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da0_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da2_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da2_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da4_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da4_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da6_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da6_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da8_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da8_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da10_p" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da10_n" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da12_p" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "da12_n" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+
+NET "db0_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db0_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db2_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db2_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db4_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db4_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db6_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db6_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db8_p"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db8_n"  IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db10_p" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db10_n" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db12_p" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+NET "db12_n" IOSTANDARD = LVDS_25 | DIFF_TERM = TRUE;
+
+NET "led"       LOC =W27;
+NET "led"       IOSTANDARD = LVCMOS25;
+NET "pgok"   LOC =C13;
+
+
+
+
+
+
+
+
+
+
